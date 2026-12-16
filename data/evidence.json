@@ -3,132 +3,132 @@
   "domains": {
     "weworkremotely.com": {
       "domain": "weworkremotely.com",
-      "checked_at": "2026-12-09T13:36:24Z",
+      "checked_at": "2026-12-16T15:50:00Z",
       "complete": true,
       "registered_at": "2013-09-25T02:24:59Z",
-      "age_days": 4823,
+      "age_days": 4830,
       "registrar": "1API GmbH",
       "resolves": true,
       "http_status": 200,
-      "final_url": "https://weworkremotely.com/remote-jobs/necsws-senior-service-designer-12-week-contract?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+      "final_url": "https://weworkremotely.com/remote-jobs/thomson-reuters-manager-customer-success-managers?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
       "redirects": [],
       "checks": [
         {
           "id": "dns",
           "result": "pass",
           "detail": null,
-          "checked_at": "2026-12-09T13:36:24Z"
+          "checked_at": "2026-12-16T15:50:00Z"
         },
         {
           "id": "http",
           "result": "200",
-          "detail": "https://weworkremotely.com/remote-jobs/necsws-senior-service-designer-12-week-contract?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-          "checked_at": "2026-12-09T13:36:24Z"
+          "detail": "https://weworkremotely.com/remote-jobs/thomson-reuters-manager-customer-success-managers?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+          "checked_at": "2026-12-16T15:50:00Z"
         },
         {
           "id": "rdap",
           "result": "ok",
           "detail": "2013-09-25T02:24:59Z",
-          "checked_at": "2026-12-09T13:36:24Z"
+          "checked_at": "2026-12-16T15:50:00Z"
         }
       ]
     },
     "remoteok.com": {
       "domain": "remoteok.com",
-      "checked_at": "2026-12-09T13:36:25Z",
+      "checked_at": "2026-12-16T15:50:01Z",
       "complete": true,
       "registered_at": "2014-10-16T05:22:57Z",
-      "age_days": 4437,
+      "age_days": 4444,
       "registrar": "NameCheap, Inc.",
       "resolves": true,
       "http_status": 200,
-      "final_url": "https://remoteOK.com/remote-jobs/remote-product-manager-healthcare-platforms-integrations-experian-1138767",
+      "final_url": "https://remoteOK.com/remote-jobs/remote-panel-content-manager-m3usa-1139013",
       "redirects": [],
       "checks": [
         {
           "id": "dns",
           "result": "pass",
           "detail": null,
-          "checked_at": "2026-12-09T13:36:25Z"
+          "checked_at": "2026-12-16T15:50:01Z"
         },
         {
           "id": "http",
           "result": "200",
-          "detail": "https://remoteOK.com/remote-jobs/remote-product-manager-healthcare-platforms-integrations-experian-1138767",
-          "checked_at": "2026-12-09T13:36:25Z"
+          "detail": "https://remoteOK.com/remote-jobs/remote-panel-content-manager-m3usa-1139013",
+          "checked_at": "2026-12-16T15:50:01Z"
         },
         {
           "id": "rdap",
           "result": "ok",
           "detail": "2014-10-16T05:22:57Z",
-          "checked_at": "2026-12-09T13:36:25Z"
+          "checked_at": "2026-12-16T15:50:01Z"
         }
       ]
     },
     "himalayas.app": {
       "domain": "himalayas.app",
-      "checked_at": "2026-12-09T13:36:26Z",
+      "checked_at": "2026-12-16T15:50:03Z",
       "complete": true,
       "registered_at": "2020-04-27T11:32:29.351Z",
-      "age_days": 2417,
+      "age_days": 2424,
       "registrar": "Namecheap Inc.",
       "resolves": true,
       "http_status": 403,
-      "final_url": "https://himalayas.app/companies/mindrift/jobs/record-first-person-videos-of-everyday-tasks-9469415272?utm_source=api",
+      "final_url": "https://himalayas.app/companies/lumen-technologies/jobs/customer-engagement-advocate-ii?utm_source=api",
       "redirects": [],
       "checks": [
         {
           "id": "dns",
           "result": "pass",
           "detail": null,
-          "checked_at": "2026-12-09T13:36:26Z"
+          "checked_at": "2026-12-16T15:50:03Z"
         },
         {
           "id": "http",
           "result": "403",
           "detail": "HTTP 403",
-          "checked_at": "2026-12-09T13:36:26Z"
+          "checked_at": "2026-12-16T15:50:03Z"
         },
         {
           "id": "rdap",
           "result": "ok",
           "detail": "2020-04-27T11:32:29.351Z",
-          "checked_at": "2026-12-09T13:36:26Z"
+          "checked_at": "2026-12-16T15:50:03Z"
         }
       ]
     },
     "cryptojobslist.com": {
       "domain": "cryptojobslist.com",
-      "checked_at": "2026-12-09T13:36:27Z",
+      "checked_at": "2026-12-16T15:50:04Z",
       "complete": true,
       "registered_at": "2017-09-27T19:50:55Z",
-      "age_days": 3359,
+      "age_days": 3366,
       "registrar": "Porkbun LLC",
       "resolves": true,
       "http_status": 206,
-      "final_url": "https://cryptojobslist.com/jobs/persian-social-media-community-remote-at-kcex",
+      "final_url": "https://cryptojobslist.com/jobs/infrastructure-support-engineer-london-at-wintermute",
       "redirects": [],
       "checks": [
         {
           "id": "dns",
           "result": "pass",
           "detail": null,
-          "checked_at": "2026-12-09T13:36:27Z"
+          "checked_at": "2026-12-16T15:50:04Z"
         },
         {
           "id": "http",
           "result": "206",
-          "detail": "https://cryptojobslist.com/jobs/persian-social-media-community-remote-at-kcex",
-          "checked_at": "2026-12-09T13:36:27Z"
+          "detail": "https://cryptojobslist.com/jobs/infrastructure-support-engineer-london-at-wintermute",
+          "checked_at": "2026-12-16T15:50:04Z"
         },
         {
           "id": "rdap",
           "result": "ok",
           "detail": "2017-09-27T19:50:55Z",
-          "checked_at": "2026-12-09T13:36:27Z"
+          "checked_at": "2026-12-16T15:50:04Z"
         }
       ]
     }
   },
-  "updated_at": "2026-12-09T13:36:27Z"
+  "updated_at": "2026-12-16T15:50:04Z"
 }
