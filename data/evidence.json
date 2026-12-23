@@ -3,132 +3,132 @@
   "domains": {
     "weworkremotely.com": {
       "domain": "weworkremotely.com",
-      "checked_at": "2026-12-16T15:50:00Z",
+      "checked_at": "2026-12-23T19:17:26Z",
       "complete": true,
       "registered_at": "2013-09-25T02:24:59Z",
-      "age_days": 4830,
+      "age_days": 4837,
       "registrar": "1API GmbH",
       "resolves": true,
       "http_status": 200,
-      "final_url": "https://weworkremotely.com/remote-jobs/thomson-reuters-manager-customer-success-managers?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "final_url": "https://weworkremotely.com/remote-jobs/fiserv-technical-consultant?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
       "redirects": [],
       "checks": [
         {
           "id": "dns",
           "result": "pass",
           "detail": null,
-          "checked_at": "2026-12-16T15:50:00Z"
+          "checked_at": "2026-12-23T19:17:26Z"
         },
         {
           "id": "http",
           "result": "200",
-          "detail": "https://weworkremotely.com/remote-jobs/thomson-reuters-manager-customer-success-managers?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-          "checked_at": "2026-12-16T15:50:00Z"
+          "detail": "https://weworkremotely.com/remote-jobs/fiserv-technical-consultant?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+          "checked_at": "2026-12-23T19:17:26Z"
         },
         {
           "id": "rdap",
           "result": "ok",
           "detail": "2013-09-25T02:24:59Z",
-          "checked_at": "2026-12-16T15:50:00Z"
+          "checked_at": "2026-12-23T19:17:26Z"
         }
       ]
     },
     "remoteok.com": {
       "domain": "remoteok.com",
-      "checked_at": "2026-12-16T15:50:01Z",
+      "checked_at": "2026-12-23T19:17:27Z",
       "complete": true,
       "registered_at": "2014-10-16T05:22:57Z",
-      "age_days": 4444,
+      "age_days": 4451,
       "registrar": "NameCheap, Inc.",
       "resolves": true,
       "http_status": 200,
-      "final_url": "https://remoteOK.com/remote-jobs/remote-panel-content-manager-m3usa-1139013",
+      "final_url": "https://remoteOK.com/remote-jobs/remote-senior-data-scientist-go-to-market-strategy-transformation-red-hat-1139424",
       "redirects": [],
       "checks": [
         {
           "id": "dns",
           "result": "pass",
           "detail": null,
-          "checked_at": "2026-12-16T15:50:01Z"
+          "checked_at": "2026-12-23T19:17:27Z"
         },
         {
           "id": "http",
           "result": "200",
-          "detail": "https://remoteOK.com/remote-jobs/remote-panel-content-manager-m3usa-1139013",
-          "checked_at": "2026-12-16T15:50:01Z"
+          "detail": "https://remoteOK.com/remote-jobs/remote-senior-data-scientist-go-to-market-strategy-transformation-red-hat-1139424",
+          "checked_at": "2026-12-23T19:17:27Z"
         },
         {
           "id": "rdap",
           "result": "ok",
           "detail": "2014-10-16T05:22:57Z",
-          "checked_at": "2026-12-16T15:50:01Z"
+          "checked_at": "2026-12-23T19:17:27Z"
         }
       ]
     },
     "himalayas.app": {
       "domain": "himalayas.app",
-      "checked_at": "2026-12-16T15:50:03Z",
+      "checked_at": "2026-12-23T19:17:29Z",
       "complete": true,
       "registered_at": "2020-04-27T11:32:29.351Z",
-      "age_days": 2424,
+      "age_days": 2431,
       "registrar": "Namecheap Inc.",
       "resolves": true,
       "http_status": 403,
-      "final_url": "https://himalayas.app/companies/lumen-technologies/jobs/customer-engagement-advocate-ii?utm_source=api",
+      "final_url": "https://himalayas.app/companies/motive/jobs/smb-account-manager-spanish?utm_source=api",
       "redirects": [],
       "checks": [
         {
           "id": "dns",
           "result": "pass",
           "detail": null,
-          "checked_at": "2026-12-16T15:50:03Z"
+          "checked_at": "2026-12-23T19:17:29Z"
         },
         {
           "id": "http",
           "result": "403",
           "detail": "HTTP 403",
-          "checked_at": "2026-12-16T15:50:03Z"
+          "checked_at": "2026-12-23T19:17:29Z"
         },
         {
           "id": "rdap",
           "result": "ok",
           "detail": "2020-04-27T11:32:29.351Z",
-          "checked_at": "2026-12-16T15:50:03Z"
+          "checked_at": "2026-12-23T19:17:29Z"
         }
       ]
     },
     "cryptojobslist.com": {
       "domain": "cryptojobslist.com",
-      "checked_at": "2026-12-16T15:50:04Z",
+      "checked_at": "2026-12-23T19:17:32Z",
       "complete": true,
       "registered_at": "2017-09-27T19:50:55Z",
-      "age_days": 3366,
+      "age_days": 3373,
       "registrar": "Porkbun LLC",
       "resolves": true,
       "http_status": 206,
-      "final_url": "https://cryptojobslist.com/jobs/infrastructure-support-engineer-london-at-wintermute",
+      "final_url": "https://cryptojobslist.com/jobs/mobile-engineer-new-york-at-fin",
       "redirects": [],
       "checks": [
         {
           "id": "dns",
           "result": "pass",
           "detail": null,
-          "checked_at": "2026-12-16T15:50:04Z"
+          "checked_at": "2026-12-23T19:17:32Z"
         },
         {
           "id": "http",
           "result": "206",
-          "detail": "https://cryptojobslist.com/jobs/infrastructure-support-engineer-london-at-wintermute",
-          "checked_at": "2026-12-16T15:50:04Z"
+          "detail": "https://cryptojobslist.com/jobs/mobile-engineer-new-york-at-fin",
+          "checked_at": "2026-12-23T19:17:32Z"
         },
         {
           "id": "rdap",
           "result": "ok",
           "detail": "2017-09-27T19:50:55Z",
-          "checked_at": "2026-12-16T15:50:04Z"
+          "checked_at": "2026-12-23T19:17:32Z"
         }
       ]
     }
   },
-  "updated_at": "2026-12-16T15:50:04Z"
+  "updated_at": "2026-12-23T19:17:38Z"
 }
