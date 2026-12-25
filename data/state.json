@@ -1,49 +1,49 @@
 {
   "version": 1,
-  "updated_at": "2026-12-25T11:04:00Z",
+  "updated_at": "2026-12-25T17:51:06Z",
   "sources": {
     "superteam": {
       "ok": true,
       "fetched": 0,
       "kept": 0,
       "dropped_location": 0,
-      "last_fetch": "2026-12-25T11:03:48Z"
+      "last_fetch": "2026-12-25T17:50:55Z"
     },
     "himalayas": {
       "ok": true,
       "fetched": 20,
-      "kept": 17,
-      "dropped_location": 3,
-      "last_fetch": "2026-12-25T11:03:48Z"
+      "kept": 14,
+      "dropped_location": 6,
+      "last_fetch": "2026-12-25T17:50:55Z"
     },
     "remoteok": {
       "ok": true,
       "fetched": 100,
       "kept": 94,
       "dropped_location": 6,
-      "last_fetch": "2026-12-25T11:03:48Z"
+      "last_fetch": "2026-12-25T17:50:55Z"
     },
     "weworkremotely": {
       "ok": true,
       "fetched": 100,
-      "kept": 83,
-      "dropped_location": 17,
-      "last_fetch": "2026-12-25T11:03:48Z",
+      "kept": 84,
+      "dropped_location": 16,
+      "last_fetch": "2026-12-25T17:50:55Z",
       "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     "cryptojobslist": {
       "ok": true,
       "fetched": 100,
-      "kept": 78,
-      "dropped_location": 22,
-      "last_fetch": "2026-12-25T11:03:48Z"
+      "kept": 77,
+      "dropped_location": 23,
+      "last_fetch": "2026-12-25T17:50:55Z"
     },
     "bluesky": {
       "ok": true,
       "fetched": 5,
       "kept": 5,
       "dropped_location": 0,
-      "last_fetch": "2026-12-25T11:03:48Z"
+      "last_fetch": "2026-12-25T17:50:55Z"
     }
   },
   "telegram_offset": 295591790,
