@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T02:48:18Z",
+  "updated_at": "2026-12-29T10:31:17Z",
   "items": [
     {
       "id": "efa66c601547de5a",
@@ -3676,6 +3676,95 @@
         "http_status": 403,
         "final_url": "https://himalayas.app/companies/motive/jobs/smb-account-manager-spanish?utm_source=api",
         "checked_at": "2026-12-23T19:17:29Z",
+        "self_hosted": false
+      }
+    },
+    {
+      "id": "74021841ee2501c2",
+      "source": "remoteok",
+      "category": "job",
+      "title": "$6K Monthly Customer Service Agent",
+      "company": "LaBottega USA",
+      "audience": "entry",
+      "competition": null,
+      "audience_locked": false,
+      "url": "https://remoteOK.com/remote-jobs/remote-6k-monthly-customer-service-agent-labottega-usa-1139468",
+      "apply_url": null,
+      "location_raw": null,
+      "social": false,
+      "nigeria_ok": null,
+      "remote": true,
+      "payment_rails": [
+        "USD"
+      ],
+      "payment_protection": "platform",
+      "salary": {
+        "min": 200000,
+        "max": 240000,
+        "currency": "USD",
+        "period": "year"
+      },
+      "posted_at": "2026-12-23T16:19:41Z",
+      "first_seen_at": "2026-12-29T10:30:37Z",
+      "deadline": null,
+      "snippet": "DO NOT APPLY IF YOU ARE NOT CURRENTLY LIVING IN THE UNITED STATES OF AMERICA. DO NOT APPLY IF YOU ARE NOT CURRENTLY LIVING IN THE UNITED STATES OF AMERICA. La Bottega USA is looking for a customer-oriented service representative that is available to work from home FT or PT. The target is to ensure excellent service standards, respond efficiently to customer inquiries and maintain high customer satisfaction.Â Click the company career webpage to read the work from home position",
+      "extra": {
+        "id": "1139468",
+        "apply_url": "https://remoteOK.com/remote-jobs/remote-6k-monthly-customer-service-agent-labottega-usa-1139468"
+      },
+      "signals": [
+        {
+          "id": "WK_NO_NAMED_HUMAN",
+          "severity": "weak",
+          "evidence": "No named person, company email or address"
+        },
+        {
+          "id": "PS_ESTABLISHED_BOARD",
+          "severity": "positive",
+          "support": 1,
+          "evidence": "remoteok"
+        },
+        {
+          "id": "PS_DISCLOSED_PAY",
+          "severity": "positive",
+          "support": 1,
+          "evidence": "salary"
+        }
+      ],
+      "tier": "screened",
+      "review": {
+        "status": "pending",
+        "by": null,
+        "at": null,
+        "note": null
+      },
+      "score": {
+        "total": 11,
+        "components": {
+          "currency": 3,
+          "protection": 1,
+          "international": 2,
+          "pay_quality": 1,
+          "freshness": 0,
+          "trending": 0,
+          "ease": 3,
+          "tier": 1
+        }
+      },
+      "sources_seen": [
+        "remoteok"
+      ],
+      "duplicate_of": null,
+      "status": "active",
+      "evidence": {
+        "domain": "remoteok.com",
+        "registered_at": "2014-10-16T05:22:57Z",
+        "age_days": 4451,
+        "registrar": "NameCheap, Inc.",
+        "resolves": true,
+        "http_status": 200,
+        "final_url": "https://remoteOK.com/remote-jobs/remote-senior-data-scientist-go-to-market-strategy-transformation-red-hat-1139424",
+        "checked_at": "2026-12-23T19:17:27Z",
         "self_hosted": false
       }
     },
@@ -47962,7 +48051,7 @@
       "posted_at": null,
       "first_seen_at": "2026-10-20T11:08:39Z",
       "deadline": null,
-      "snippet": "Tags: Web3 Jobs • Web3 Python Jobs • Cryptocurrency Backend Jobs • Cryptocurrency Security Jobs • Blockchain Remote Jobs • Cryptocurrency Full Time Jobs • Cryptocurrency Web3 Jobs • Cryptocurrency Stablecoin Jobs About the Job zerohash's Applied AI team manages two fronts: an internal Intelligence Core (a system connectivity and control layer) and external agentic-commerce products. This role acts as the engineering backbone for both—building the access layer, audit logging, ",
+      "snippet": "Tags: Web3 Jobs • Cryptocurrency Python Jobs • Blockchain Backend Jobs • Blockchain Security Jobs • Blockchain Remote Jobs • Cryptocurrency Full Time Jobs • Cryptocurrency Web3 Jobs • Cryptocurrency Stablecoin Jobs About the Job zerohash's Applied AI team manages two fronts: an internal Intelligence Core (a system connectivity and control layer) and external agentic-commerce products. This role acts as the engineering backbone for both—building the access layer, audit logging",
       "extra": {},
       "signals": [
         {
@@ -49712,7 +49801,7 @@
       "posted_at": null,
       "first_seen_at": "2026-10-21T06:33:12Z",
       "deadline": null,
-      "snippet": "Tags: Web3 Jobs • Blockchain Remote Jobs • Blockchain Web3 Jobs • Web3 Operations Jobs • Blockchain Startup Jobs • Cryptocurrency Ai Jobs • Web3 Full Time Jobs About Ritual Ritual is building a sovereign layer for AI. Our first phase, Infernet, is the first product of its kind to enable developers to access models both on-chain via smart contracts and off-chain. Our next phase, the Ritual chain, will be a sovereign layer custom-built to support AI-native operations and enable",
+      "snippet": "Tags: Web3 Jobs • Blockchain Remote Jobs • Blockchain Web3 Jobs • Cryptocurrency Operations Jobs • Cryptocurrency Startup Jobs • Cryptocurrency Ai Jobs • Blockchain Full Time Jobs About Ritual Ritual is building a sovereign layer for AI. Our first phase, Infernet, is the first product of its kind to enable developers to access models both on-chain via smart contracts and off-chain. Our next phase, the Ritual chain, will be a sovereign layer custom-built to support AI-native o",
       "extra": {},
       "signals": [
         {
@@ -54568,7 +54657,7 @@
       "posted_at": null,
       "first_seen_at": "2026-10-25T05:46:11Z",
       "deadline": null,
-      "snippet": "Tags: Web3 Jobs • Web3 Operations Jobs • Cryptocurrency Director Jobs • Blockchain Compliance Jobs • Cryptocurrency Remote Jobs • Web3 Full Time Jobs • Cryptocurrency Web3 Jobs • Web3 Stablecoin Jobs As Chief Operating and Trust Officer, Circle National Trust, you will operationalize this business and will serve as a principal resource to Circle Group’s executive leadership team and the Board of Directors of Circle National Trust, with chief responsibility for Circle National",
+      "snippet": "Tags: Web3 Jobs • Web3 Operations Jobs • Web3 Director Jobs • Cryptocurrency Compliance Jobs • Web3 Remote Jobs • Blockchain Full Time Jobs • Blockchain Web3 Jobs • Web3 Stablecoin Jobs As Chief Operating and Trust Officer, Circle National Trust, you will operationalize this business and will serve as a principal resource to Circle Group’s executive leadership team and the Board of Directors of Circle National Trust, with chief responsibility for Circle National Trust operati",
       "extra": {},
       "signals": [
         {
@@ -106644,7 +106733,7 @@
       "posted_at": null,
       "first_seen_at": "2026-12-19T16:37:23Z",
       "deadline": null,
-      "snippet": "Tags: Web3 Jobs • Cryptocurrency Remote Jobs • Blockchain Web3 Jobs • Cryptocurrency Non Tech Jobs • Cryptocurrency Legal Jobs • Web3 Executive Jobs • Blockchain Compliance Jobs • Web3 Operations Jobs • Cryptocurrency Aml Jobs • Cryptocurrency Startup Jobs • Blockchain Contract Jobs • Web3 Data Jobs • Web3 Ai Jobs • Web3 Full Time Jobs About Ritual Ritual is building a sovereign, execution layer for AI, with our private testnet already live and running. The Ritual chain is th",
+      "snippet": "Tags: Web3 Jobs • Cryptocurrency Remote Jobs • Web3 Web3 Jobs • Blockchain Non Tech Jobs • Blockchain Legal Jobs • Web3 Executive Jobs • Blockchain Compliance Jobs • Cryptocurrency Operations Jobs • Web3 Aml Jobs • Cryptocurrency Startup Jobs • Blockchain Contract Jobs • Cryptocurrency Data Jobs • Cryptocurrency Ai Jobs • Cryptocurrency Full Time Jobs About Ritual Ritual is building a sovereign, execution layer for AI, with our private testnet already live and running. The Ri",
       "extra": {},
       "signals": [
         {
@@ -111006,7 +111095,7 @@
       "posted_at": null,
       "first_seen_at": "2026-12-23T12:27:46Z",
       "deadline": null,
-      "snippet": "Tags: Web3 Jobs • Blockchain Finance Jobs • Web3 Hedge Fund Jobs • Blockchain Director Jobs • Blockchain Accounting Jobs We're looking for a tech-savvy, results-oriented Head of Finance to provide merchant acquiring support and financial oversight for crypto-related features in Luxembourg. Your scope will range from managing financial control and trading, to overseeing accounting, tax, and treasury activities. Apply here 👉 Head of Finance (Crypto)",
+      "snippet": "Tags: Web3 Jobs • Web3 Finance Jobs • Cryptocurrency Hedge Fund Jobs • Cryptocurrency Director Jobs • Cryptocurrency Accounting Jobs We're looking for a tech-savvy, results-oriented Head of Finance to provide merchant acquiring support and financial oversight for crypto-related features in Luxembourg. Your scope will range from managing financial control and trading, to overseeing accounting, tax, and treasury activities. Apply here 👉 Head of Finance (Crypto)",
       "extra": {},
       "signals": [
         {
@@ -113327,7 +113416,7 @@
       "posted_at": null,
       "first_seen_at": "2026-12-25T22:31:38Z",
       "deadline": null,
-      "snippet": "Tags: Web3 Jobs • Blockchain Accounting Jobs • Web3 Manager Jobs • Blockchain Remote Jobs • Web3 Full Time Jobs • Web3 Web3 Jobs • Cryptocurrency Stablecoin Jobs As an Accounting Manager, GL Operations & Intercompany, you'll join the Controllership team to support Global GL Operations end-to-end month-end close processes and directly oversee Coinbase's global intercompany framework and general ledger functions. The GL Operations team ensures the integrity of our global consol",
+      "snippet": "Tags: Web3 Jobs • Web3 Accounting Jobs • Web3 Manager Jobs • Web3 Remote Jobs • Cryptocurrency Full Time Jobs • Cryptocurrency Web3 Jobs • Cryptocurrency Stablecoin Jobs As an Accounting Manager, GL Operations & Intercompany, you'll join the Controllership team to support Global GL Operations end-to-end month-end close processes and directly oversee Coinbase's global intercompany framework and general ledger functions. The GL Operations team ensures the integrity of our globa",
       "extra": {},
       "signals": [
         {
@@ -113872,7 +113961,7 @@
       "posted_at": null,
       "first_seen_at": "2026-12-26T09:04:22Z",
       "deadline": null,
-      "snippet": "Tags: Web3 Jobs • Cryptocurrency Compliance Jobs • Blockchain Manager Jobs • Web3 Aml Jobs • Cryptocurrency Remote Jobs • Cryptocurrency Full Time Jobs • Cryptocurrency Web3 Jobs • Web3 Stablecoin Jobs We are seeking an experienced compliance leader to serve as Money Laundering Reporting Officer (MLRO) for Coinbase's Abu Dhabi-based subsidiary. This is a founding role within our Compliance organization: you will build the AML/CTF/PF/Sanctions compliance program in a high-grow",
+      "snippet": "Tags: Web3 Jobs • Web3 Compliance Jobs • Web3 Manager Jobs • Blockchain Aml Jobs • Cryptocurrency Remote Jobs • Web3 Full Time Jobs • Web3 Web3 Jobs • Cryptocurrency Stablecoin Jobs We are seeking an experienced compliance leader to serve as Money Laundering Reporting Officer (MLRO) for Coinbase's Abu Dhabi-based subsidiary. This is a founding role within our Compliance organization: you will build the AML/CTF/PF/Sanctions compliance program in a high-growth market and direct",
       "extra": {},
       "signals": [
         {
@@ -117995,6 +118084,375 @@
           "severity": "weak",
           "evidence": "No named person, company email or address"
         },
+        {
+          "id": "PS_ESTABLISHED_BOARD",
+          "severity": "positive",
+          "support": 1,
+          "evidence": "himalayas"
+        },
+        {
+          "id": "PS_DISCLOSED_PAY",
+          "severity": "positive",
+          "support": 1,
+          "evidence": "salary"
+        }
+      ],
+      "tier": "screened",
+      "review": {
+        "status": "pending",
+        "by": null,
+        "at": null,
+        "note": null
+      },
+      "score": {
+        "total": 8,
+        "components": {
+          "currency": 3,
+          "protection": 1,
+          "international": 2,
+          "pay_quality": 1,
+          "freshness": 0,
+          "trending": 0,
+          "ease": 0,
+          "tier": 1
+        }
+      },
+      "sources_seen": [
+        "himalayas"
+      ],
+      "duplicate_of": null,
+      "status": "active",
+      "evidence": {
+        "domain": "himalayas.app",
+        "registered_at": "2020-04-27T11:32:29.351Z",
+        "age_days": 2431,
+        "registrar": "Namecheap Inc.",
+        "resolves": true,
+        "http_status": 403,
+        "final_url": "https://himalayas.app/companies/motive/jobs/smb-account-manager-spanish?utm_source=api",
+        "checked_at": "2026-12-23T19:17:29Z",
+        "self_hosted": false
+      }
+    },
+    {
+      "id": "b64599930e48b156",
+      "source": "himalayas",
+      "category": "job",
+      "title": "Senior DevOps Engineer",
+      "company": "Smile Train",
+      "audience": "skilled",
+      "competition": null,
+      "audience_locked": false,
+      "url": "https://himalayas.app/companies/smile-train/jobs/senior-devops-engineer?utm_source=api",
+      "apply_url": null,
+      "location_raw": "Mexico",
+      "social": false,
+      "nigeria_ok": null,
+      "remote": true,
+      "payment_rails": [
+        "USD"
+      ],
+      "payment_protection": "platform",
+      "salary": {
+        "min": 4500,
+        "max": 5500,
+        "currency": "USD",
+        "period": "monthly"
+      },
+      "posted_at": null,
+      "first_seen_at": "2026-12-29T10:30:36Z",
+      "deadline": null,
+      "snippet": "About Smile Train Smile Train is the world’s leading cleft-focused organization. Our vision is a world where everyone has access to safe, high-quality comprehensive cleft care and can live a full and healthy life. We train and support doctors and other medical professionals to provide our patients with free, life-changing, comprehensive cleft treatment. This sustainable model has allowed us to support more than 2 million cleft surgeries in 95+ countries since our founding in ",
+      "extra": {
+        "guid": "https://himalayas.app/companies/smile-train/jobs/senior-devops-engineer",
+        "timezones": [
+          -8,
+          -7,
+          -6,
+          -5
+        ]
+      },
+      "signals": [
+        {
+          "id": "WK_NO_NAMED_HUMAN",
+          "severity": "weak",
+          "evidence": "No named person, company email or address"
+        },
+        {
+          "id": "PS_ESTABLISHED_BOARD",
+          "severity": "positive",
+          "support": 1,
+          "evidence": "himalayas"
+        },
+        {
+          "id": "PS_DISCLOSED_PAY",
+          "severity": "positive",
+          "support": 1,
+          "evidence": "salary"
+        }
+      ],
+      "tier": "screened",
+      "review": {
+        "status": "pending",
+        "by": null,
+        "at": null,
+        "note": null
+      },
+      "score": {
+        "total": 8,
+        "components": {
+          "currency": 3,
+          "protection": 1,
+          "international": 2,
+          "pay_quality": 1,
+          "freshness": 0,
+          "trending": 0,
+          "ease": 0,
+          "tier": 1
+        }
+      },
+      "sources_seen": [
+        "himalayas"
+      ],
+      "duplicate_of": null,
+      "status": "active",
+      "evidence": {
+        "domain": "himalayas.app",
+        "registered_at": "2020-04-27T11:32:29.351Z",
+        "age_days": 2431,
+        "registrar": "Namecheap Inc.",
+        "resolves": true,
+        "http_status": 403,
+        "final_url": "https://himalayas.app/companies/motive/jobs/smb-account-manager-spanish?utm_source=api",
+        "checked_at": "2026-12-23T19:17:29Z",
+        "self_hosted": false
+      }
+    },
+    {
+      "id": "5ca525814e8477ee",
+      "source": "himalayas",
+      "category": "job",
+      "title": "Strategy Manager, Life Sciences R&D",
+      "company": "Accenture",
+      "audience": "skilled",
+      "competition": null,
+      "audience_locked": false,
+      "url": "https://himalayas.app/companies/accenture/jobs/strategy-manager-life-sciences-r-d?utm_source=api",
+      "apply_url": null,
+      "location_raw": "United States",
+      "social": false,
+      "nigeria_ok": false,
+      "remote": true,
+      "payment_rails": [
+        "USD"
+      ],
+      "payment_protection": "platform",
+      "salary": {
+        "min": 87400,
+        "max": 253000,
+        "currency": "USD",
+        "period": "annual"
+      },
+      "posted_at": null,
+      "first_seen_at": "2026-12-29T10:30:36Z",
+      "deadline": null,
+      "snippet": "About the role: We are seeking a Manager or to play a critical role within our growing R&D strategy team to focus on R&D reinvention across the value chain: helping clients move beyond incremental improvement to AI-enabled transformation of how they discover, develop, and deliver medicines. This high-impact role sits at the intersection of biopharma R&D, digital innovation, and enterprise transformation — advising R&D leaders at the world's leading pharmaceutical and biotech ",
+      "extra": {
+        "guid": "https://himalayas.app/companies/accenture/jobs/strategy-manager-life-sciences-r-d",
+        "timezones": [
+          -10,
+          -9,
+          -8,
+          -7,
+          -6,
+          -5,
+          14
+        ]
+      },
+      "signals": [
+        {
+          "id": "PS_ESTABLISHED_BOARD",
+          "severity": "positive",
+          "support": 1,
+          "evidence": "himalayas"
+        },
+        {
+          "id": "PS_DISCLOSED_PAY",
+          "severity": "positive",
+          "support": 1,
+          "evidence": "salary"
+        }
+      ],
+      "tier": "screened",
+      "review": {
+        "status": "pending",
+        "by": null,
+        "at": null,
+        "note": null
+      },
+      "score": {
+        "total": 8,
+        "components": {
+          "currency": 3,
+          "protection": 1,
+          "international": 2,
+          "pay_quality": 1,
+          "freshness": 0,
+          "trending": 0,
+          "ease": 0,
+          "tier": 1
+        }
+      },
+      "sources_seen": [
+        "himalayas"
+      ],
+      "duplicate_of": null,
+      "status": "active",
+      "evidence": {
+        "domain": "himalayas.app",
+        "registered_at": "2020-04-27T11:32:29.351Z",
+        "age_days": 2431,
+        "registrar": "Namecheap Inc.",
+        "resolves": true,
+        "http_status": 403,
+        "final_url": "https://himalayas.app/companies/motive/jobs/smb-account-manager-spanish?utm_source=api",
+        "checked_at": "2026-12-23T19:17:29Z",
+        "self_hosted": false
+      }
+    },
+    {
+      "id": "c905fc3286dc6375",
+      "source": "himalayas",
+      "category": "job",
+      "title": "Senior iOS developer",
+      "company": "Tangem AG",
+      "audience": "skilled",
+      "competition": null,
+      "audience_locked": false,
+      "url": "https://himalayas.app/companies/tangem-ag/jobs/senior-ios-developer-119814532?utm_source=api",
+      "apply_url": null,
+      "location_raw": "Switzerland",
+      "social": false,
+      "nigeria_ok": null,
+      "remote": true,
+      "payment_rails": [
+        "CRYPTO"
+      ],
+      "payment_protection": "platform",
+      "salary": {
+        "min": null,
+        "max": null,
+        "currency": null,
+        "period": "annual"
+      },
+      "posted_at": null,
+      "first_seen_at": "2026-12-29T10:30:36Z",
+      "deadline": null,
+      "snippet": "Tangem is a blockchain technology company founded in 2017, headquartered in Zug, Switzerland, with branches in North America, Eastern Europe, and APAC. We make a smartcard-based hardware cold wallet and the mobile app that comes with it: it is used in 220 countries, and a single wallet supports thousands of tokens across dozens of blockchains. About the project The Tangem iOS app is a self-custodial crypto wallet that works with Tangem hardware cards over NFC and with mobile-",
+      "extra": {
+        "guid": "https://himalayas.app/companies/tangem-ag/jobs/senior-ios-developer-119814532",
+        "timezones": [
+          1
+        ]
+      },
+      "signals": [
+        {
+          "id": "WK_NO_NAMED_HUMAN",
+          "severity": "weak",
+          "evidence": "No named person, company email or address"
+        },
+        {
+          "id": "PS_ESTABLISHED_BOARD",
+          "severity": "positive",
+          "support": 1,
+          "evidence": "himalayas"
+        },
+        {
+          "id": "PS_DISCLOSED_PAY",
+          "severity": "positive",
+          "support": 1,
+          "evidence": "salary"
+        }
+      ],
+      "tier": "screened",
+      "review": {
+        "status": "pending",
+        "by": null,
+        "at": null,
+        "note": null
+      },
+      "score": {
+        "total": 8,
+        "components": {
+          "currency": 4,
+          "protection": 1,
+          "international": 2,
+          "pay_quality": 0,
+          "freshness": 0,
+          "trending": 0,
+          "ease": 0,
+          "tier": 1
+        }
+      },
+      "sources_seen": [
+        "himalayas"
+      ],
+      "duplicate_of": null,
+      "status": "active",
+      "evidence": {
+        "domain": "himalayas.app",
+        "registered_at": "2020-04-27T11:32:29.351Z",
+        "age_days": 2431,
+        "registrar": "Namecheap Inc.",
+        "resolves": true,
+        "http_status": 403,
+        "final_url": "https://himalayas.app/companies/motive/jobs/smb-account-manager-spanish?utm_source=api",
+        "checked_at": "2026-12-23T19:17:29Z",
+        "self_hosted": false
+      }
+    },
+    {
+      "id": "c0fd2b83cc41f3b1",
+      "source": "himalayas",
+      "category": "job",
+      "title": "Enterprise Productivity & Performance Consultant",
+      "company": "Accenture",
+      "audience": "skilled",
+      "competition": null,
+      "audience_locked": false,
+      "url": "https://himalayas.app/companies/accenture/jobs/enterprise-productivity-performance-consultant?utm_source=api",
+      "apply_url": null,
+      "location_raw": "United States",
+      "social": false,
+      "nigeria_ok": false,
+      "remote": true,
+      "payment_rails": [
+        "USD"
+      ],
+      "payment_protection": "platform",
+      "salary": {
+        "min": 59100,
+        "max": 188100,
+        "currency": "USD",
+        "period": "annual"
+      },
+      "posted_at": null,
+      "first_seen_at": "2026-12-29T10:30:36Z",
+      "deadline": null,
+      "snippet": "Why Enterprise Productivity & Performance? In today's environment, CEOs, boards, and investors are under increasing pressure to deliver sustainable growth while improving productivity, expanding margins, and funding future innovation. Enterprise leaders are navigating a complex landscape shaped by economic uncertainty, disruptive technologies, evolving customer expectations, and the rapid acceleration of AI. The organizations that outperform are those that can simultaneously ",
+      "extra": {
+        "guid": "https://himalayas.app/companies/accenture/jobs/enterprise-productivity-performance-consultant",
+        "timezones": [
+          -10,
+          -9,
+          -8,
+          -7,
+          -6,
+          -5,
+          14
+        ]
+      },
+      "signals": [
         {
           "id": "PS_ESTABLISHED_BOARD",
           "severity": "positive",
@@ -124952,7 +125410,7 @@
       "posted_at": null,
       "first_seen_at": "2026-10-20T11:08:39Z",
       "deadline": null,
-      "snippet": "Tags: Web3 Jobs • Blockchain Product Designer Jobs • Cryptocurrency Frontend Jobs • Web3 Ai Jobs • Web3 Research Jobs • Cryptocurrency Full Time Jobs • Blockchain Web3 Jobs About OG.com OG.com is a fast-growing, CFTC-regulated Prediction Market platform powered by cutting-edge technology. We’re building an engaging marketplace where users trade on real-world outcomes - from major sports and elections to cultural and financial events. With a sleek mobile-first app and a passio",
+      "snippet": "Tags: Web3 Jobs • Web3 Product Designer Jobs • Cryptocurrency Frontend Jobs • Blockchain Ai Jobs • Cryptocurrency Research Jobs • Cryptocurrency Full Time Jobs • Blockchain Web3 Jobs About OG.com OG.com is a fast-growing, CFTC-regulated Prediction Market platform powered by cutting-edge technology. We’re building an engaging marketplace where users trade on real-world outcomes - from major sports and elections to cultural and financial events. With a sleek mobile-first app an",
       "extra": {},
       "signals": [
         {
@@ -125022,7 +125480,7 @@
       "posted_at": null,
       "first_seen_at": "2026-10-20T11:08:39Z",
       "deadline": null,
-      "snippet": "Tags: Web3 Jobs • Web3 Product Manager Jobs • Blockchain Finance Jobs • Cryptocurrency Compliance Jobs • Blockchain UI/UX Jobs • Cryptocurrency Data Jobs • Web3 Web3 Jobs About Us OG is a Crypto.com company building a new prediction market experience — where it pays to be right. We combine the accessibility of a consumer app, the engagement of a social layer, and the rigor of an institutional-grade platform so fans and consumers can trade on real-world outcomes: sports, finan",
+      "snippet": "Tags: Web3 Jobs • Blockchain Product Manager Jobs • Web3 Finance Jobs • Blockchain Compliance Jobs • Cryptocurrency UI/UX Jobs • Web3 Data Jobs • Web3 Web3 Jobs About Us OG is a Crypto.com company building a new prediction market experience — where it pays to be right. We combine the accessibility of a consumer app, the engagement of a social layer, and the rigor of an institutional-grade platform so fans and consumers can trade on real-world outcomes: sports, finance, politi",
       "extra": {},
       "signals": [
         {
@@ -125092,7 +125550,7 @@
       "posted_at": null,
       "first_seen_at": "2026-10-20T11:08:39Z",
       "deadline": null,
-      "snippet": "Tags: Web3 Jobs • Cryptocurrency Data Analyst Jobs • Cryptocurrency Finance Jobs • Cryptocurrency Python Jobs • Blockchain Remote Jobs • Cryptocurrency Full Time Jobs • Cryptocurrency Web3 Jobs Operating beyond the scope of conventional services or solutions engineering, Deployment Strategists function as embedded technical advisors. You will manage the entire spectrum of customer outcomes, initiating with deep discovery and investigative work and culminating in the design, i",
+      "snippet": "Tags: Web3 Jobs • Web3 Data Analyst Jobs • Cryptocurrency Finance Jobs • Web3 Python Jobs • Web3 Remote Jobs • Blockchain Full Time Jobs • Blockchain Web3 Jobs Operating beyond the scope of conventional services or solutions engineering, Deployment Strategists function as embedded technical advisors. You will manage the entire spectrum of customer outcomes, initiating with deep discovery and investigative work and culminating in the design, integration, deployment, and long-t",
       "extra": {},
       "signals": [
         {
@@ -125603,7 +126061,7 @@
       "posted_at": null,
       "first_seen_at": "2026-10-20T11:08:39Z",
       "deadline": null,
-      "snippet": "Tags: Web3 Jobs • Blockchain Analyst Jobs • Web3 Finance Jobs • Cryptocurrency Research Jobs • Web3 Content Jobs • Blockchain Web3 Jobs Pantera Capital is the first institutional investment firm focused exclusively on bitcoin, other digital currencies, and companies in the blockchain tech ecosystem. Pantera launched the first cryptocurrency fund in the United States in 2013. The firm subsequently launched the first exclusively-blockchain venture fund. In 2017, Pantera was the",
+      "snippet": "Tags: Web3 Jobs • Cryptocurrency Analyst Jobs • Web3 Finance Jobs • Blockchain Research Jobs • Blockchain Content Jobs • Web3 Web3 Jobs Pantera Capital is the first institutional investment firm focused exclusively on bitcoin, other digital currencies, and companies in the blockchain tech ecosystem. Pantera launched the first cryptocurrency fund in the United States in 2013. The firm subsequently launched the first exclusively-blockchain venture fund. In 2017, Pantera was the",
       "extra": {},
       "signals": [
         {
@@ -126559,7 +127017,7 @@
       "posted_at": null,
       "first_seen_at": "2026-10-20T11:08:39Z",
       "deadline": null,
-      "snippet": "Tags: Web3 Jobs • Cryptocurrency Sales Jobs • Blockchain Finance Jobs • Web3 Cryptography Jobs • Web3 Web3 Jobs • Blockchain Stablecoin Jobs BitGo is the leading infrastructure provider of digital asset solutions, delivering custody, wallets, staking, trading, financing, and settlement services from regulated cold storage. Since our founding in 2013, we have focused on enabling our clients to securely navigate the digital asset space. With a global presence and multiple Trust",
+      "snippet": "Tags: Web3 Jobs • Web3 Sales Jobs • Web3 Finance Jobs • Cryptocurrency Cryptography Jobs • Blockchain Web3 Jobs • Web3 Stablecoin Jobs BitGo is the leading infrastructure provider of digital asset solutions, delivering custody, wallets, staking, trading, financing, and settlement services from regulated cold storage. Since our founding in 2013, we have focused on enabling our clients to securely navigate the digital asset space. With a global presence and multiple Trust compa",
       "extra": {},
       "signals": [
         {
@@ -128621,7 +129079,7 @@
       "posted_at": null,
       "first_seen_at": "2026-10-21T17:38:14Z",
       "deadline": null,
-      "snippet": "Tags: Web3 Jobs • Blockchain Remote Jobs • Blockchain Web3 Jobs • Web3 Developer Jobs • Web3 Engineering Jobs • Web3 Full Time Jobs • Web3 Compliance Jobs • Web3 Operations Jobs • Cryptocurrency Move Jobs • Web3 Startup Jobs • Cryptocurrency Data Jobs • Cryptocurrency Finance Jobs • Cryptocurrency Ai Jobs • Cryptocurrency Stablecoin Jobs About the Company Rain makes the next generation of payments possible across the globe. We’re a lean and mighty team of passionate builders ",
+      "snippet": "Tags: Web3 Jobs • Blockchain Remote Jobs • Web3 Web3 Jobs • Cryptocurrency Developer Jobs • Blockchain Engineering Jobs • Blockchain Full Time Jobs • Blockchain Compliance Jobs • Web3 Operations Jobs • Cryptocurrency Move Jobs • Cryptocurrency Startup Jobs • Cryptocurrency Data Jobs • Web3 Finance Jobs • Cryptocurrency Ai Jobs • Web3 Stablecoin Jobs About the Company Rain makes the next generation of payments possible across the globe. We’re a lean and mighty team of passiona",
       "extra": {},
       "signals": [
         {
@@ -128846,7 +129304,7 @@
       "posted_at": null,
       "first_seen_at": "2026-10-22T03:37:05Z",
       "deadline": null,
-      "snippet": "Tags: Web3 Jobs • Web3 Recruiter Jobs • Cryptocurrency Lead Level Jobs • Cryptocurrency Talent Acquisition Jobs • Web3 Remote Jobs • Blockchain Full Time Jobs • Blockchain Web3 Jobs About Chainlink Chainlink is the industry-standard oracle platform bringing the capital markets onchain and powering the majority of decentralized finance (DeFi). The Chainlink stack provides the essential data, interoperability, compliance, and privacy standards needed to power advanced blockchai",
+      "snippet": "Tags: Web3 Jobs • Cryptocurrency Recruiter Jobs • Blockchain Lead Level Jobs • Cryptocurrency Talent Acquisition Jobs • Blockchain Remote Jobs • Blockchain Full Time Jobs • Blockchain Web3 Jobs About Chainlink Chainlink is the industry-standard oracle platform bringing the capital markets onchain and powering the majority of decentralized finance (DeFi). The Chainlink stack provides the essential data, interoperability, compliance, and privacy standards needed to power advanc",
       "extra": {},
       "signals": [
         {
@@ -129216,7 +129674,7 @@
       "posted_at": null,
       "first_seen_at": "2026-10-22T14:23:23Z",
       "deadline": null,
-      "snippet": "Tags: Web3 Jobs • Cryptocurrency Compliance Jobs • Cryptocurrency Legal Jobs • Cryptocurrency Finance Jobs • Cryptocurrency Manager Jobs • Cryptocurrency Full Time Jobs • Blockchain Web3 Jobs • Cryptocurrency Stablecoin Jobs • Web3 Payments Jobs Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our industry-leading security, use",
+      "snippet": "Tags: Web3 Jobs • Blockchain Compliance Jobs • Web3 Legal Jobs • Blockchain Finance Jobs • Web3 Manager Jobs • Blockchain Full Time Jobs • Cryptocurrency Web3 Jobs • Cryptocurrency Stablecoin Jobs • Blockchain Payments Jobs Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our industry-leading security, user fund transparency, t",
       "extra": {},
       "signals": [
         {
@@ -129968,7 +130426,7 @@
       "posted_at": null,
       "first_seen_at": "2026-10-23T15:46:52Z",
       "deadline": null,
-      "snippet": "Tags: Web3 Jobs • Cryptocurrency Full Stack Jobs • Blockchain Senior Jobs • Cryptocurrency Typescript Jobs • Cryptocurrency Node Js Jobs • Web3 React Native Jobs • Blockchain Web3 Jobs • Web3 Stablecoin Jobs About Fin Fin is a next-generation payments platform built for high-value, global, and instant transactions. We are a Series A-stage company backed by Sequoia, Circle, and other notable investors. Powered by stablecoins, Fin enables users and businesses to move millions o",
+      "snippet": "Tags: Web3 Jobs • Blockchain Full Stack Jobs • Cryptocurrency Senior Jobs • Cryptocurrency Typescript Jobs • Web3 Node Js Jobs • Cryptocurrency React Native Jobs • Blockchain Web3 Jobs • Cryptocurrency Stablecoin Jobs About Fin Fin is a next-generation payments platform built for high-value, global, and instant transactions. We are a Series A-stage company backed by Sequoia, Circle, and other notable investors. Powered by stablecoins, Fin enables users and businesses to move ",
       "extra": {},
       "signals": [
         {
@@ -130043,7 +130501,7 @@
       "posted_at": null,
       "first_seen_at": "2026-10-23T15:46:52Z",
       "deadline": null,
-      "snippet": "Tags: Web3 Jobs • Web3 Mobile Jobs • Web3 React Native Jobs • Cryptocurrency Full Time Jobs • Cryptocurrency Engineering Jobs • Blockchain Finance Jobs • Cryptocurrency Web3 Jobs • Blockchain Stablecoin Jobs About Fin Fin is a next-generation payments platform built for high-value, global, and instant transactions. We are a Series A-stage company backed by Sequoia, Circle, and other notable investors. Powered by stablecoins, Fin enables users and businesses to move millions o",
+      "snippet": "Tags: Web3 Jobs • Web3 Mobile Jobs • Blockchain React Native Jobs • Cryptocurrency Full Time Jobs • Web3 Engineering Jobs • Web3 Finance Jobs • Cryptocurrency Web3 Jobs • Cryptocurrency Stablecoin Jobs About Fin Fin is a next-generation payments platform built for high-value, global, and instant transactions. We are a Series A-stage company backed by Sequoia, Circle, and other notable investors. Powered by stablecoins, Fin enables users and businesses to move millions of doll",
       "extra": {},
       "signals": [
         {
@@ -130682,7 +131140,7 @@
       "posted_at": null,
       "first_seen_at": "2026-10-25T05:46:11Z",
       "deadline": null,
-      "snippet": "Tags: Web3 Jobs • Cryptocurrency Marketing Jobs • Cryptocurrency Manager Jobs • Blockchain Remote Jobs • Blockchain Full Time Jobs • Cryptocurrency Web3 Jobs • Cryptocurrency Stablecoin Jobs • Blockchain Growth Jobs About ARQ ARQ is one of the fastest-growing fintechs in the world. Our mission is to redefine how people interact with money across borders, building the infrastructure to move value seamlessly. We’re still early in our journey, which means every person who joins ",
+      "snippet": "Tags: Web3 Jobs • Cryptocurrency Marketing Jobs • Blockchain Manager Jobs • Blockchain Remote Jobs • Cryptocurrency Full Time Jobs • Web3 Web3 Jobs • Blockchain Stablecoin Jobs • Cryptocurrency Growth Jobs About ARQ ARQ is one of the fastest-growing fintechs in the world. Our mission is to redefine how people interact with money across borders, building the infrastructure to move value seamlessly. We’re still early in our journey, which means every person who joins shapes the",
       "extra": {},
       "signals": [
         {
@@ -130832,7 +131290,7 @@
       "posted_at": null,
       "first_seen_at": "2026-10-25T20:57:44Z",
       "deadline": null,
-      "snippet": "Tags: Web3 Jobs • Web3 Backend Jobs • Cryptocurrency SRE Jobs • Web3 Full Time Jobs • Cryptocurrency Web3 Jobs We are a team to design, develop, maintain, and improve software for various ventures projects, i.e., projects that are adjacent to our core businesses and are bootstrapped fast with a lean team. You will be actively involved in the design of various components behind scalable applications, from frontend UI to backend infrastructure. Job Duty and Responsibility: 1. I",
+      "snippet": "Tags: Web3 Jobs • Cryptocurrency Backend Jobs • Cryptocurrency SRE Jobs • Cryptocurrency Full Time Jobs • Web3 Web3 Jobs We are a team to design, develop, maintain, and improve software for various ventures projects, i.e., projects that are adjacent to our core businesses and are bootstrapped fast with a lean team. You will be actively involved in the design of various components behind scalable applications, from frontend UI to backend infrastructure. Job Duty and Responsibi",
       "extra": {},
       "signals": [
         {
@@ -131671,7 +132129,7 @@
       "posted_at": null,
       "first_seen_at": "2026-10-26T19:32:33Z",
       "deadline": null,
-      "snippet": "Tags: Web3 Jobs • Blockchain Legal Jobs • Web3 Contract Jobs • Web3 Finance Jobs • Web3 Web3 Jobs • Web3 Stablecoin Jobs About the Company Rain makes the next generation of payments possible across the globe. We're a lean and mighty team of passionate builders and veteran founders. Our infrastructure makes stablecoins usable in the real-world by powering card transactions, cross-border payments, B2B purchases, remittances, and more. We partner with fintechs, neobanks, and ins",
+      "snippet": "Tags: Web3 Jobs • Cryptocurrency Legal Jobs • Blockchain Contract Jobs • Blockchain Finance Jobs • Web3 Web3 Jobs • Cryptocurrency Stablecoin Jobs About the Company Rain makes the next generation of payments possible across the globe. We're a lean and mighty team of passionate builders and veteran founders. Our infrastructure makes stablecoins usable in the real-world by powering card transactions, cross-border payments, B2B purchases, remittances, and more. We partner with f",
       "extra": {},
       "signals": [
         {
@@ -132068,7 +132526,7 @@
       "posted_at": null,
       "first_seen_at": "2026-10-27T08:00:37Z",
       "deadline": null,
-      "snippet": "Tags: Web3 Jobs • Cryptocurrency Full Time Jobs • Web3 Remote Jobs • Cryptocurrency Research Jobs • Blockchain Engineering Jobs • Cryptocurrency Non Tech Jobs Global Services is the centre of expertise at Chainalysis — the team that translates our platform, data, and investigative capabilities into real-world impact for customers across law enforcement, national security, financial institutions, and the broader crypto ecosystem. Chainalysis is seeking a Deployment Strategist ",
+      "snippet": "Tags: Web3 Jobs • Blockchain Full Time Jobs • Blockchain Remote Jobs • Cryptocurrency Research Jobs • Cryptocurrency Engineering Jobs • Cryptocurrency Non Tech Jobs Global Services is the centre of expertise at Chainalysis — the team that translates our platform, data, and investigative capabilities into real-world impact for customers across law enforcement, national security, financial institutions, and the broader crypto ecosystem. Chainalysis is seeking a Deployment Strat",
       "extra": {},
       "signals": [
         {
@@ -132143,7 +132601,7 @@
       "posted_at": null,
       "first_seen_at": "2026-10-27T08:00:37Z",
       "deadline": null,
-      "snippet": "Tags: Web3 Jobs • Blockchain Web3 Jobs • Blockchain Developer Jobs • Web3 Trading Jobs • Cryptocurrency Compliance Jobs • Blockchain DevOps Jobs • Blockchain Java Jobs • Cryptocurrency Venture Capital Jobs • Cryptocurrency Data Jobs • Cryptocurrency Finance Jobs • Web3 Ai Jobs • Blockchain Linux Jobs • Blockchain Full Time Jobs Who We Are: Galaxy is a global leader in digital assets and data center infrastructure, delivering solutions that accelerate progress in finance and a",
+      "snippet": "Tags: Web3 Jobs • Cryptocurrency Web3 Jobs • Cryptocurrency Developer Jobs • Blockchain Trading Jobs • Cryptocurrency Compliance Jobs • Web3 DevOps Jobs • Cryptocurrency Java Jobs • Blockchain Venture Capital Jobs • Cryptocurrency Data Jobs • Cryptocurrency Finance Jobs • Blockchain Ai Jobs • Web3 Linux Jobs • Web3 Full Time Jobs Who We Are: Galaxy is a global leader in digital assets and data center infrastructure, delivering solutions that accelerate progress in finance and",
       "extra": {},
       "signals": [
         {
@@ -132683,7 +133141,7 @@
       "posted_at": null,
       "first_seen_at": "2026-10-28T08:58:07Z",
       "deadline": null,
-      "snippet": "Tags: Web3 Jobs • Cryptocurrency Senior Jobs • Web3 Backend Jobs • Cryptocurrency Engineering Jobs • Cryptocurrency Typescript Jobs • Web3 Node Js Jobs • Web3 Web3 Jobs • Blockchain Stablecoin Jobs About Fin Fin is a next-generation payments platform built for high-value, global, and instant transactions. We are a Series A-stage company backed by Sequoia, Circle, and other notable investors. Powered by stablecoins, Fin enables users and businesses to move millions of dollars ",
+      "snippet": "Tags: Web3 Jobs • Web3 Senior Jobs • Blockchain Backend Jobs • Blockchain Engineering Jobs • Cryptocurrency Typescript Jobs • Web3 Node Js Jobs • Cryptocurrency Web3 Jobs • Blockchain Stablecoin Jobs About Fin Fin is a next-generation payments platform built for high-value, global, and instant transactions. We are a Series A-stage company backed by Sequoia, Circle, and other notable investors. Powered by stablecoins, Fin enables users and businesses to move millions of dollar",
       "extra": {},
       "signals": [
         {
@@ -132758,7 +133216,7 @@
       "posted_at": null,
       "first_seen_at": "2026-10-28T08:58:07Z",
       "deadline": null,
-      "snippet": "Tags: Web3 Jobs • Cryptocurrency Senior Jobs • Cryptocurrency Designer Jobs • Blockchain Remote Jobs • Blockchain Full Time Jobs • Blockchain Web3 Jobs Building the Future of Open Finance Payward - the parent company behind Kraken, NinjaTrader, Breakout, xStocks, Payward Services and CF Benchmarks - has spent the last 15 years building one of the most modern and globally accessible financial infrastructure platforms in the industry, built to advance an open, global financial ",
+      "snippet": "Tags: Web3 Jobs • Cryptocurrency Senior Jobs • Cryptocurrency Designer Jobs • Cryptocurrency Remote Jobs • Blockchain Full Time Jobs • Blockchain Web3 Jobs Building the Future of Open Finance Payward - the parent company behind Kraken, NinjaTrader, Breakout, xStocks, Payward Services and CF Benchmarks - has spent the last 15 years building one of the most modern and globally accessible financial infrastructure platforms in the industry, built to advance an open, global financ",
       "extra": {},
       "signals": [
         {
@@ -133278,7 +133736,7 @@
       "posted_at": null,
       "first_seen_at": "2026-10-29T06:28:44Z",
       "deadline": null,
-      "snippet": "Tags: Web3 Jobs • Web3 Web3 Jobs • Cryptocurrency Developer Jobs • Blockchain Trading Jobs • Web3 Junior Level Jobs • Web3 Compliance Jobs • Blockchain DevOps Jobs • Web3 DeFi Jobs • Web3 Venture Capital Jobs • Blockchain Data Jobs • Web3 Finance Jobs • Blockchain Ai Jobs • Web3 Linux Jobs • Web3 Full Time Jobs Who We Are: Galaxy is a global leader in digital assets and data center infrastructure, delivering solutions that accelerate progress in finance and artificial intelli",
+      "snippet": "Tags: Web3 Jobs • Cryptocurrency Web3 Jobs • Cryptocurrency Developer Jobs • Blockchain Trading Jobs • Web3 Junior Level Jobs • Web3 Compliance Jobs • Cryptocurrency DevOps Jobs • Blockchain DeFi Jobs • Cryptocurrency Venture Capital Jobs • Web3 Data Jobs • Web3 Finance Jobs • Web3 Ai Jobs • Web3 Linux Jobs • Blockchain Full Time Jobs Who We Are: Galaxy is a global leader in digital assets and data center infrastructure, delivering solutions that accelerate progress in financ",
       "extra": {},
       "signals": [
         {
@@ -133321,12 +133779,12 @@
       "evidence": {
         "domain": "cryptojobslist.com",
         "registered_at": "2017-09-27T19:50:55Z",
-        "age_days": 3323,
+        "age_days": 3373,
         "registrar": "Porkbun LLC",
         "resolves": true,
         "http_status": 206,
-        "final_url": "https://cryptojobslist.com/jobs/forward-deployed-lead-new-york-ny-at-galaxy",
-        "checked_at": "2026-11-03T17:09:31Z",
+        "final_url": "https://cryptojobslist.com/jobs/mobile-engineer-new-york-at-fin",
+        "checked_at": "2026-12-23T19:17:32Z",
         "self_hosted": false
       }
     },
@@ -133353,7 +133811,7 @@
       "posted_at": null,
       "first_seen_at": "2026-10-29T06:28:44Z",
       "deadline": null,
-      "snippet": "Tags: Web3 Jobs • Blockchain SRE Jobs • Web3 Sysadmin Jobs • Web3 Operations Jobs • Web3 Full Time Jobs • Cryptocurrency Web3 Jobs Who We Are: Galaxy Digital Inc. (Nasdaq: GLXY) is a global leader in digital assets and data center infrastructure, growing the economy that runs on code. Galaxy delivers the onchain infrastructure that connects institutions to digital assets, including trading, advisory, asset management, staking, self-custody, and tokenization. Galaxy also devel",
+      "snippet": "Tags: Web3 Jobs • Web3 SRE Jobs • Blockchain Sysadmin Jobs • Cryptocurrency Operations Jobs • Web3 Full Time Jobs • Blockchain Web3 Jobs Who We Are: Galaxy Digital Inc. (Nasdaq: GLXY) is a global leader in digital assets and data center infrastructure, growing the economy that runs on code. Galaxy delivers the onchain infrastructure that connects institutions to digital assets, including trading, advisory, asset management, staking, self-custody, and tokenization. Galaxy also",
       "extra": {},
       "signals": [
         {
@@ -133401,12 +133859,12 @@
       "evidence": {
         "domain": "cryptojobslist.com",
         "registered_at": "2017-09-27T19:50:55Z",
-        "age_days": 3323,
+        "age_days": 3373,
         "registrar": "Porkbun LLC",
         "resolves": true,
         "http_status": 206,
-        "final_url": "https://cryptojobslist.com/jobs/forward-deployed-lead-new-york-ny-at-galaxy",
-        "checked_at": "2026-11-03T17:09:31Z",
+        "final_url": "https://cryptojobslist.com/jobs/mobile-engineer-new-york-at-fin",
+        "checked_at": "2026-12-23T19:17:32Z",
         "self_hosted": false
       }
     },
@@ -133433,7 +133891,7 @@
       "posted_at": null,
       "first_seen_at": "2026-10-29T06:28:44Z",
       "deadline": null,
-      "snippet": "Tags: Web3 Jobs • Cryptocurrency Marketing Jobs • Cryptocurrency Content Writer Jobs • Cryptocurrency Remote Jobs • Web3 Full Time Jobs • Web3 Web3 Jobs Product Marketing turns Chainalysis innovation into customer value. We position our intelligence as solutions customers can understand and consume through our platform, shape how we commercialize them, and give GTM the stories and strategic assets to win. The public sector is a priority growth segment for Chainalysis, spannin",
+      "snippet": "Tags: Web3 Jobs • Cryptocurrency Marketing Jobs • Cryptocurrency Content Writer Jobs • Blockchain Remote Jobs • Cryptocurrency Full Time Jobs • Blockchain Web3 Jobs Product Marketing turns Chainalysis innovation into customer value. We position our intelligence as solutions customers can understand and consume through our platform, shape how we commercialize them, and give GTM the stories and strategic assets to win. The public sector is a priority growth segment for Chainaly",
       "extra": {},
       "signals": [
         {
@@ -133481,12 +133939,12 @@
       "evidence": {
         "domain": "cryptojobslist.com",
         "registered_at": "2017-09-27T19:50:55Z",
-        "age_days": 3323,
+        "age_days": 3373,
         "registrar": "Porkbun LLC",
         "resolves": true,
         "http_status": 206,
-        "final_url": "https://cryptojobslist.com/jobs/forward-deployed-lead-new-york-ny-at-galaxy",
-        "checked_at": "2026-11-03T17:09:31Z",
+        "final_url": "https://cryptojobslist.com/jobs/mobile-engineer-new-york-at-fin",
+        "checked_at": "2026-12-23T19:17:32Z",
         "self_hosted": false
       }
     },
@@ -162474,7 +162932,7 @@
       "apply_url": null,
       "location_raw": "New York, United States",
       "social": false,
-      "nigeria_ok": false,
+      "nigeria_ok": true,
       "remote": true,
       "payment_rails": [
         "CRYPTO"
@@ -162484,7 +162942,7 @@
       "posted_at": null,
       "first_seen_at": "2026-12-19T05:56:53Z",
       "deadline": null,
-      "snippet": "Tags: Web3 Jobs • Cryptocurrency Product Manager Jobs • Cryptocurrency Growth Jobs • Blockchain Mobile Jobs • Blockchain Full Time Jobs • Blockchain Web3 Jobs BitGo (NYSE: BTGO) is the digital asset infrastructure company delivering custody, wallets, staking, trading, financing, stablecoins, and settlement services from regulated cold storage. Since 2013, BitGo has focused on accelerating the transition of the financial system to a digital asset economy. BitGo maintains a glo",
+      "snippet": "Tags: Web3 Jobs • Blockchain Product Manager Jobs • Web3 Growth Jobs • Cryptocurrency Mobile Jobs • Web3 Full Time Jobs • Cryptocurrency Web3 Jobs BitGo (NYSE: BTGO) is the digital asset infrastructure company delivering custody, wallets, staking, trading, financing, stablecoins, and settlement services from regulated cold storage. Since 2013, BitGo has focused on accelerating the transition of the financial system to a digital asset economy. BitGo maintains a global presence",
       "extra": {},
       "signals": [
         {
@@ -162709,7 +163167,7 @@
       "posted_at": null,
       "first_seen_at": "2026-12-19T11:42:38Z",
       "deadline": null,
-      "snippet": "Tags: Web3 Jobs • Cryptocurrency Product Designer Jobs • Blockchain Senior Jobs • Web3 Remote Jobs • Blockchain Full Time Jobs • Blockchain Web3 Jobs Building the Future of Open Finance Payward - the parent company behind Kraken, NinjaTrader, Breakout, xStocks, Payward Services and CF Benchmarks - has spent the last 15 years building one of the most modern and globally accessible financial infrastructure platforms in the industry, built to advance an open, global financial sy",
+      "snippet": "Tags: Web3 Jobs • Cryptocurrency Product Designer Jobs • Web3 Senior Jobs • Web3 Remote Jobs • Cryptocurrency Full Time Jobs • Cryptocurrency Web3 Jobs Building the Future of Open Finance Payward - the parent company behind Kraken, NinjaTrader, Breakout, xStocks, Payward Services and CF Benchmarks - has spent the last 15 years building one of the most modern and globally accessible financial infrastructure platforms in the industry, built to advance an open, global financial ",
       "extra": {},
       "signals": [
         {
@@ -162784,7 +163242,7 @@
       "posted_at": null,
       "first_seen_at": "2026-12-19T11:42:38Z",
       "deadline": null,
-      "snippet": "Tags: Web3 Jobs • Web3 Event Marketing Jobs • Blockchain Senior Jobs • Blockchain Web3 Jobs • Blockchain Remote Jobs • Cryptocurrency Full Time Jobs Interested in working on cutting-edge blockchain technology and creating equitable access to the global financial system? Since 2014, the mission-driven team at the Stellar Development Foundation (SDF) has helped fuel the tremendous growth of the Stellar blockchain network, an open-source platform that operates at high-scale toda",
+      "snippet": "Tags: Web3 Jobs • Web3 Event Marketing Jobs • Blockchain Senior Jobs • Cryptocurrency Web3 Jobs • Web3 Remote Jobs • Web3 Full Time Jobs Interested in working on cutting-edge blockchain technology and creating equitable access to the global financial system? Since 2014, the mission-driven team at the Stellar Development Foundation (SDF) has helped fuel the tremendous growth of the Stellar blockchain network, an open-source platform that operates at high-scale today. Developer",
       "extra": {},
       "signals": [
         {
@@ -162859,7 +163317,7 @@
       "posted_at": null,
       "first_seen_at": "2026-12-20T07:40:53Z",
       "deadline": null,
-      "snippet": "Tags: Web3 Jobs • Blockchain Senior Jobs • Cryptocurrency Backend Jobs • Cryptocurrency Golang Jobs • Blockchain Full Time Jobs • Web3 Web3 Jobs Coinbase is seeking experienced backend engineers to join our team to build out the next generation of crypto-forward products and features. You will solve unique, large scale, highly complex technical problems, bridging the constraints posed by web-scale applications and blockchain technology. You will help build the next generation",
+      "snippet": "Tags: Web3 Jobs • Blockchain Senior Jobs • Blockchain Backend Jobs • Cryptocurrency Golang Jobs • Blockchain Full Time Jobs • Cryptocurrency Web3 Jobs Coinbase is seeking experienced backend engineers to join our team to build out the next generation of crypto-forward products and features. You will solve unique, large scale, highly complex technical problems, bridging the constraints posed by web-scale applications and blockchain technology. You will help build the next gene",
       "extra": {},
       "signals": [
         {
@@ -162934,7 +163392,7 @@
       "posted_at": null,
       "first_seen_at": "2026-12-20T18:35:17Z",
       "deadline": null,
-      "snippet": "Tags: Web3 Jobs • Web3 Remote Jobs • Cryptocurrency Full Time Jobs ACTUARUS secures real-world transactions using the technology of the virtual world, the blockchain. We're not hiring one person. We're welcoming referral partners. Your commission is paid automatically to your wallet in USDC, instantly and with no delay, as soon as the buyer deposits the funds. There is no limit on the number of partners: everyone is welcome. You don't need a network, a community or an audienc",
+      "snippet": "Tags: Web3 Jobs • Blockchain Remote Jobs • Web3 Full Time Jobs ACTUARUS secures real-world transactions using the technology of the virtual world, the blockchain. We're not hiring one person. We're welcoming referral partners. Your commission is paid automatically to your wallet in USDC, instantly and with no delay, as soon as the buyer deposits the funds. There is no limit on the number of partners: everyone is welcome. You don't need a network, a community or an audience. S",
       "extra": {},
       "signals": [
         {
@@ -163102,7 +163560,7 @@
       "posted_at": null,
       "first_seen_at": "2026-12-21T16:47:05Z",
       "deadline": null,
-      "snippet": "Tags: Web3 Jobs • Cryptocurrency DevOps Jobs • Web3 Security Jobs • Blockchain Senior Jobs • Cryptocurrency Full Time Jobs • Web3 Web3 Jobs Staff DevOps Engineer, Cyber Intelligence Location: Tel Aviv, Israel (hybrid) About the role Cyber Intelligence Collection is a new team at Chainalysis developing ways to gather intelligence on threat actors operating onchain and offchain. We work with researchers, data scientists, engineers, and intelligence analysts to help our customer",
+      "snippet": "Tags: Web3 Jobs • Web3 DevOps Jobs • Blockchain Security Jobs • Blockchain Senior Jobs • Cryptocurrency Full Time Jobs • Web3 Web3 Jobs Staff DevOps Engineer, Cyber Intelligence Location: Tel Aviv, Israel (hybrid) About the role Cyber Intelligence Collection is a new team at Chainalysis developing ways to gather intelligence on threat actors operating onchain and offchain. We work with researchers, data scientists, engineers, and intelligence analysts to help our customers in",
       "extra": {},
       "signals": [
         {
@@ -163177,7 +163635,7 @@
       "posted_at": null,
       "first_seen_at": "2026-12-21T16:47:05Z",
       "deadline": null,
-      "snippet": "Tags: Web3 Jobs • Blockchain Security Jobs • Web3 Ai Jobs • Web3 Full Time Jobs • Web3 Web3 Jobs The role eToro Engineering is moving to agentic development. Across the organization, we use AI agents to plan, to write and review code, and to support day-to-day work. More code shipped faster means security must move at the same speed and with the same kinds of tools. As the security partner embedded in the product lifecycle, you will be involved from the moment a product, feat",
+      "snippet": "Tags: Web3 Jobs • Blockchain Security Jobs • Web3 Ai Jobs • Cryptocurrency Full Time Jobs • Cryptocurrency Web3 Jobs The role eToro Engineering is moving to agentic development. Across the organization, we use AI agents to plan, to write and review code, and to support day-to-day work. More code shipped faster means security must move at the same speed and with the same kinds of tools. As the security partner embedded in the product lifecycle, you will be involved from the mo",
       "extra": {},
       "signals": [
         {
@@ -163257,7 +163715,7 @@
       "posted_at": null,
       "first_seen_at": "2026-12-21T16:47:05Z",
       "deadline": null,
-      "snippet": "Tags: Web3 Jobs • Cryptocurrency Compliance Jobs • Cryptocurrency Aml Jobs • Web3 Legal Jobs • Blockchain Finance Jobs • Web3 Full Time Jobs • Web3 Web3 Jobs Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our industry-leading security, user fund transparency, trading engine speed, deep liquidity, and an unmatched portfolio of",
+      "snippet": "Tags: Web3 Jobs • Blockchain Compliance Jobs • Blockchain Aml Jobs • Blockchain Legal Jobs • Blockchain Finance Jobs • Blockchain Full Time Jobs • Web3 Web3 Jobs Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our industry-leading security, user fund transparency, trading engine speed, deep liquidity, and an unmatched portfoli",
       "extra": {},
       "signals": [
         {
@@ -163332,7 +163790,7 @@
       "posted_at": null,
       "first_seen_at": "2026-12-21T16:47:05Z",
       "deadline": null,
-      "snippet": "Tags: Web3 Jobs • Web3 Product Manager Jobs • Cryptocurrency Senior Jobs • Web3 Compliance Jobs • Cryptocurrency KYC Jobs • Cryptocurrency Full Time Jobs • Web3 Web3 Jobs • Cryptocurrency Stablecoin Jobs MoonPay Enterprise is for builders with something to prove. This isn't a \"work on cool crypto stuff\" company. It's a high-standards, high-velocity, high-accountability company building the operating system for value movement. If the internet moves information, we move value: ",
+      "snippet": "Tags: Web3 Jobs • Web3 Product Manager Jobs • Blockchain Senior Jobs • Blockchain Compliance Jobs • Cryptocurrency KYC Jobs • Cryptocurrency Full Time Jobs • Blockchain Web3 Jobs • Cryptocurrency Stablecoin Jobs MoonPay Enterprise is for builders with something to prove. This isn't a \"work on cool crypto stuff\" company. It's a high-standards, high-velocity, high-accountability company building the operating system for value movement. If the internet moves information, we move",
       "extra": {},
       "signals": [
         {
@@ -163407,7 +163865,7 @@
       "posted_at": null,
       "first_seen_at": "2026-12-22T11:46:19Z",
       "deadline": null,
-      "snippet": "Tags: Web3 Jobs • Cryptocurrency Engineering Jobs • Cryptocurrency Backend Jobs • Blockchain Senior Jobs • Blockchain Lead Level Jobs • Blockchain Full Time Jobs • Cryptocurrency Remote Jobs • Cryptocurrency Web3 Jobs • Cryptocurrency Stablecoin Jobs About Lead Bank Lead is a banking infrastructure platform trusted by the most innovative companies to power complex financial products. We enable fintechs to offer compliant, programmable services like payments, lending, and digi",
+      "snippet": "Tags: Web3 Jobs • Web3 Engineering Jobs • Web3 Backend Jobs • Web3 Senior Jobs • Cryptocurrency Lead Level Jobs • Blockchain Full Time Jobs • Web3 Remote Jobs • Blockchain Web3 Jobs • Cryptocurrency Stablecoin Jobs About Lead Bank Lead is a banking infrastructure platform trusted by the most innovative companies to power complex financial products. We enable fintechs to offer compliant, programmable services like payments, lending, and digital assets at scale. Banking has mov",
       "extra": {},
       "signals": [
         {
@@ -163552,7 +164010,7 @@
       "posted_at": null,
       "first_seen_at": "2026-12-22T18:51:05Z",
       "deadline": null,
-      "snippet": "Tags: Web3 Jobs • Cryptocurrency Business Development Jobs • Web3 Remote Jobs • Web3 Full Time Jobs About the Company Bitbase is a global digital asset trading platform dedicated to building a secure, stable, and efficient crypto asset infrastructure. Unlike platforms that blindly chase market trends, Bitbase focuses on professional contract trading and building a sustainable, professional trading environment for individual traders and institutional users. We reject a casino-",
+      "snippet": "Tags: Web3 Jobs • Web3 Business Development Jobs • Web3 Remote Jobs • Web3 Full Time Jobs About the Company Bitbase is a global digital asset trading platform dedicated to building a secure, stable, and efficient crypto asset infrastructure. Unlike platforms that blindly chase market trends, Bitbase focuses on professional contract trading and building a sustainable, professional trading environment for individual traders and institutional users. We reject a casino-like tradi",
       "extra": {},
       "signals": [
         {
@@ -163628,7 +164086,7 @@
       "posted_at": null,
       "first_seen_at": "2026-12-22T23:41:07Z",
       "deadline": null,
-      "snippet": "Tags: Web3 Jobs • Blockchain Growth Jobs • Web3 Content Jobs • Web3 Remote Jobs • Web3 Full Time Jobs Moon is a crypto payments company building Bitcoin and stablecoin-backed Visa cards, gift cards, and USD payment infrastructure. We're looking for a creative, hands-on content creator to grow Moon's social media presence and our founder's personal brand, particularly on X. This is not a traditional marketing management role. We want someone who loves making content, understan",
+      "snippet": "Tags: Web3 Jobs • Blockchain Growth Jobs • Web3 Content Jobs • Blockchain Remote Jobs • Cryptocurrency Full Time Jobs Moon is a crypto payments company building Bitcoin and stablecoin-backed Visa cards, gift cards, and USD payment infrastructure. We're looking for a creative, hands-on content creator to grow Moon's social media presence and our founder's personal brand, particularly on X. This is not a traditional marketing management role. We want someone who loves making co",
       "extra": {},
       "signals": [
         {
@@ -163703,7 +164161,7 @@
       "posted_at": null,
       "first_seen_at": "2026-12-23T05:01:15Z",
       "deadline": null,
-      "snippet": "Tags: Web3 Jobs • Blockchain Operations Jobs • Blockchain Analyst Jobs • Cryptocurrency Exchange Jobs • Blockchain Full Time Jobs • Web3 Web3 Jobs We are a team to design, develop, maintain, and improve software for various ventures projects, i.e., projects that are adjacent to our core businesses and are bootstrapped fast with a lean team. You will be actively involved in the design of various components behind scalable applications, from frontend UI to backend infrastructur",
+      "snippet": "Tags: Web3 Jobs • Blockchain Operations Jobs • Cryptocurrency Analyst Jobs • Blockchain Exchange Jobs • Blockchain Full Time Jobs • Blockchain Web3 Jobs We are a team to design, develop, maintain, and improve software for various ventures projects, i.e., projects that are adjacent to our core businesses and are bootstrapped fast with a lean team. You will be actively involved in the design of various components behind scalable applications, from frontend UI to backend infrast",
       "extra": {},
       "signals": [
         {
@@ -163871,7 +164329,7 @@
       "posted_at": null,
       "first_seen_at": "2026-12-24T05:09:05Z",
       "deadline": null,
-      "snippet": "Tags: Web3 Jobs • Cryptocurrency Accounting Jobs • Cryptocurrency Manager Jobs • Blockchain Operations Jobs • Cryptocurrency Full Time Jobs • Blockchain Web3 Jobs Senior Manager, Global Payroll Role Purpose The Senior Manager, Global Payroll is a hands-on people leader responsible for operating and continuously improving Chainalysis's US & international payroll and Employer of Record (EOR) operations. This hands-on leadership role will report to the Vice President, Global Con",
+      "snippet": "Tags: Web3 Jobs • Cryptocurrency Accounting Jobs • Cryptocurrency Manager Jobs • Cryptocurrency Operations Jobs • Blockchain Full Time Jobs • Web3 Web3 Jobs Senior Manager, Global Payroll Role Purpose The Senior Manager, Global Payroll is a hands-on people leader responsible for operating and continuously improving Chainalysis's US & international payroll and Employer of Record (EOR) operations. This hands-on leadership role will report to the Vice President, Global Controlle",
       "extra": {},
       "signals": [
         {
@@ -163946,7 +164404,7 @@
       "posted_at": null,
       "first_seen_at": "2026-12-24T05:09:05Z",
       "deadline": null,
-      "snippet": "Tags: Web3 Jobs • Cryptocurrency Analyst Jobs • Cryptocurrency Quality Assurance Jobs • Cryptocurrency Compliance Jobs • Cryptocurrency Full Time Jobs • Cryptocurrency Web3 Jobs • Web3 Stablecoin Jobs As a Sr. Complaints Analyst on the Complaints Quality Control team within Customer Experience, you'll audit post-QC and dispute-related cases across Consumer Complaints, Regulatory Complaints, and Litigation Support to ensure accurate, consistent, and regulator-ready outcomes. Y",
+      "snippet": "Tags: Web3 Jobs • Cryptocurrency Analyst Jobs • Blockchain Quality Assurance Jobs • Blockchain Compliance Jobs • Cryptocurrency Full Time Jobs • Blockchain Web3 Jobs • Cryptocurrency Stablecoin Jobs As a Sr. Complaints Analyst on the Complaints Quality Control team within Customer Experience, you'll audit post-QC and dispute-related cases across Consumer Complaints, Regulatory Complaints, and Litigation Support to ensure accurate, consistent, and regulator-ready outcomes. You",
       "extra": {},
       "signals": [
         {
@@ -164205,7 +164663,7 @@
       "posted_at": null,
       "first_seen_at": "2026-12-25T17:50:58Z",
       "deadline": null,
-      "snippet": "Tags: Web3 Jobs • Cryptocurrency Backend Jobs • Blockchain Rust Jobs • Cryptocurrency Senior Jobs • Blockchain Remote Jobs • Web3 Full Time Jobs • Blockchain Web3 Jobs Building the Future of Open Finance Payward - the parent company behind Kraken, NinjaTrader, Breakout, xStocks, Payward Services and CF Benchmarks - has spent the last 15 years building one of the most modern and globally accessible financial infrastructure platforms in the industry, built to advance an open, g",
+      "snippet": "Tags: Web3 Jobs • Blockchain Backend Jobs • Cryptocurrency Rust Jobs • Blockchain Senior Jobs • Web3 Remote Jobs • Cryptocurrency Full Time Jobs • Cryptocurrency Web3 Jobs Building the Future of Open Finance Payward - the parent company behind Kraken, NinjaTrader, Breakout, xStocks, Payward Services and CF Benchmarks - has spent the last 15 years building one of the most modern and globally accessible financial infrastructure platforms in the industry, built to advance an ope",
       "extra": {},
       "signals": [
         {
@@ -164280,7 +164738,7 @@
       "posted_at": null,
       "first_seen_at": "2026-12-25T17:50:58Z",
       "deadline": null,
-      "snippet": "Tags: Web3 Jobs • Cryptocurrency Senior Jobs • Web3 Analyst Jobs • Cryptocurrency Compliance Jobs • Blockchain Remote Jobs • Cryptocurrency Full Time Jobs • Blockchain Web3 Jobs Building the Future of Open Finance Payward - the parent company behind Kraken, NinjaTrader, Breakout, xStocks, Payward Services and CF Benchmarks - has spent the last 15 years building one of the most modern and globally accessible financial infrastructure platforms in the industry, built to advance ",
+      "snippet": "Tags: Web3 Jobs • Cryptocurrency Senior Jobs • Blockchain Analyst Jobs • Cryptocurrency Compliance Jobs • Web3 Remote Jobs • Cryptocurrency Full Time Jobs • Cryptocurrency Web3 Jobs Building the Future of Open Finance Payward - the parent company behind Kraken, NinjaTrader, Breakout, xStocks, Payward Services and CF Benchmarks - has spent the last 15 years building one of the most modern and globally accessible financial infrastructure platforms in the industry, built to adva",
       "extra": {},
       "signals": [
         {
@@ -164345,7 +164803,7 @@
       "apply_url": null,
       "location_raw": "Brazil, Peru, Colombia, Argentina, Mexico, Brazil",
       "social": false,
-      "nigeria_ok": true,
+      "nigeria_ok": null,
       "remote": true,
       "payment_rails": [
         "CRYPTO"
@@ -164355,7 +164813,7 @@
       "posted_at": null,
       "first_seen_at": "2026-12-26T09:04:22Z",
       "deadline": null,
-      "snippet": "Tags: Web3 Jobs • Web3 Compliance Jobs • Blockchain Aml Jobs • Web3 Risk Jobs • Blockchain Remote Jobs • Blockchain Full Time Jobs • Web3 Web3 Jobs Building the Future of Open Finance Payward - the parent company behind Kraken, NinjaTrader, Breakout, xStocks, Payward Services and CF Benchmarks - has spent the last 15 years building one of the most modern and globally accessible financial infrastructure platforms in the industry, built to advance an open, global financial syst",
+      "snippet": "Tags: Web3 Jobs • Cryptocurrency Compliance Jobs • Blockchain Aml Jobs • Blockchain Risk Jobs • Cryptocurrency Remote Jobs • Blockchain Full Time Jobs • Cryptocurrency Web3 Jobs Building the Future of Open Finance Payward - the parent company behind Kraken, NinjaTrader, Breakout, xStocks, Payward Services and CF Benchmarks - has spent the last 15 years building one of the most modern and globally accessible financial infrastructure platforms in the industry, built to advance ",
       "extra": {},
       "signals": [
         {
@@ -164430,7 +164888,7 @@
       "posted_at": null,
       "first_seen_at": "2026-12-26T09:04:22Z",
       "deadline": null,
-      "snippet": "Tags: Web3 Jobs • Blockchain Analyst Jobs • Web3 Quantum Jobs • Web3 Security Jobs • Cryptocurrency Full Time Jobs • Web3 Web3 Jobs Quantum computing will eventually break the public-key cryptography that protects the world's data, and organizations need to start preparing now. Our Post-Quantum Cryptography (PQC) team helps clients find where cryptography lives in their environments, assess their exposure, and plan and carry out migration to quantum-safe standards. If you are",
+      "snippet": "Tags: Web3 Jobs • Web3 Analyst Jobs • Web3 Quantum Jobs • Blockchain Security Jobs • Cryptocurrency Full Time Jobs • Blockchain Web3 Jobs Quantum computing will eventually break the public-key cryptography that protects the world's data, and organizations need to start preparing now. Our Post-Quantum Cryptography (PQC) team helps clients find where cryptography lives in their environments, assess their exposure, and plan and carry out migration to quantum-safe standards. If y",
       "extra": {},
       "signals": [
         {
@@ -164500,7 +164958,7 @@
       "posted_at": null,
       "first_seen_at": "2026-12-26T19:57:08Z",
       "deadline": null,
-      "snippet": "Tags: Web3 Jobs • Blockchain Full Time Jobs • Web3 Remote Jobs • Web3 Executive Jobs • Blockchain Sales Jobs • Cryptocurrency Web3 Jobs A once-in-a-generation shift is underway. Global banks, fintechs, and TradFi leaders — JPMorgan, Visa, PayPal, and more — are moving beyond pilots to launch real products on crypto rails. At the same time, the most sophisticated Web3 teams are scaling faster than ever, building the infrastructure for an entirely new financial system. Alchemy ",
+      "snippet": "Tags: Web3 Jobs • Blockchain Full Time Jobs • Cryptocurrency Remote Jobs • Cryptocurrency Executive Jobs • Web3 Sales Jobs • Web3 Web3 Jobs A once-in-a-generation shift is underway. Global banks, fintechs, and TradFi leaders — JPMorgan, Visa, PayPal, and more — are moving beyond pilots to launch real products on crypto rails. At the same time, the most sophisticated Web3 teams are scaling faster than ever, building the infrastructure for an entirely new financial system. Alch",
       "extra": {},
       "signals": [
         {
@@ -164570,7 +165028,7 @@
       "posted_at": null,
       "first_seen_at": "2026-12-27T09:52:44Z",
       "deadline": null,
-      "snippet": "Tags: Web3 Jobs • Web3 Operations Jobs • Cryptocurrency Compliance Jobs • Blockchain KYC Jobs • Cryptocurrency Full Time Jobs • Blockchain Web3 Jobs BitGo (NYSE: BTGO) is the digital asset infrastructure company delivering custody, wallets, staking, trading, financing, stablecoins, and settlement services from regulated cold storage. Since 2013, BitGo has focused on accelerating the transition of the financial system to a digital asset economy. BitGo maintains a global presen",
+      "snippet": "Tags: Web3 Jobs • Cryptocurrency Operations Jobs • Web3 Compliance Jobs • Blockchain KYC Jobs • Web3 Full Time Jobs • Blockchain Web3 Jobs BitGo (NYSE: BTGO) is the digital asset infrastructure company delivering custody, wallets, staking, trading, financing, stablecoins, and settlement services from regulated cold storage. Since 2013, BitGo has focused on accelerating the transition of the financial system to a digital asset economy. BitGo maintains a global presence and mul",
       "extra": {},
       "signals": [
         {
@@ -164645,7 +165103,7 @@
       "posted_at": null,
       "first_seen_at": "2026-12-27T16:49:17Z",
       "deadline": null,
-      "snippet": "Tags: Web3 Jobs • Cryptocurrency Product Manager Jobs • Web3 Growth Jobs • Web3 Remote Jobs • Web3 Full Time Jobs • Cryptocurrency Web3 Jobs Building the Future of Open Finance Payward - the parent company behind Kraken, NinjaTrader, Breakout, xStocks, Payward Services and CF Benchmarks - has spent the last 15 years building one of the most modern and globally accessible financial infrastructure platforms in the industry, built to advance an open, global financial system. The",
+      "snippet": "Tags: Web3 Jobs • Blockchain Product Manager Jobs • Blockchain Growth Jobs • Blockchain Remote Jobs • Blockchain Full Time Jobs • Blockchain Web3 Jobs Building the Future of Open Finance Payward - the parent company behind Kraken, NinjaTrader, Breakout, xStocks, Payward Services and CF Benchmarks - has spent the last 15 years building one of the most modern and globally accessible financial infrastructure platforms in the industry, built to advance an open, global financial s",
       "extra": {},
       "signals": [
         {
@@ -164715,7 +165173,7 @@
       "posted_at": null,
       "first_seen_at": "2026-12-27T16:49:17Z",
       "deadline": null,
-      "snippet": "Tags: Web3 Jobs • Cryptocurrency Marketing Jobs • Cryptocurrency Remote Jobs • Web3 Full Time Jobs • Cryptocurrency Web3 Jobs Building the Future of Open Finance Payward - the parent company behind Kraken, NinjaTrader, Breakout, xStocks, Payward Services and CF Benchmarks - has spent the last 15 years building one of the most modern and globally accessible financial infrastructure platforms in the industry, built to advance an open, global financial system. Before you apply, ",
+      "snippet": "Tags: Web3 Jobs • Cryptocurrency Marketing Jobs • Cryptocurrency Remote Jobs • Cryptocurrency Full Time Jobs • Web3 Web3 Jobs Building the Future of Open Finance Payward - the parent company behind Kraken, NinjaTrader, Breakout, xStocks, Payward Services and CF Benchmarks - has spent the last 15 years building one of the most modern and globally accessible financial infrastructure platforms in the industry, built to advance an open, global financial system. Before you apply, ",
       "extra": {},
       "signals": [
         {
@@ -164790,7 +165248,7 @@
       "posted_at": null,
       "first_seen_at": "2026-12-27T16:49:17Z",
       "deadline": null,
-      "snippet": "Tags: Web3 Jobs • Blockchain Accounting Jobs • Cryptocurrency Manager Jobs • Blockchain Full Time Jobs • Cryptocurrency Remote Jobs • Web3 Web3 Jobs About Alchemy Our mission is to bring blockchain to a billion people. The Alchemy Platform is a world class developer platform designed to make building on the blockchain easy. We've built leading infrastructure in the space, powering over $105 billion in transactions for tens of millions of users in 99% of countries worldwide. T",
+      "snippet": "Tags: Web3 Jobs • Web3 Accounting Jobs • Blockchain Manager Jobs • Blockchain Full Time Jobs • Blockchain Remote Jobs • Cryptocurrency Web3 Jobs About Alchemy Our mission is to bring blockchain to a billion people. The Alchemy Platform is a world class developer platform designed to make building on the blockchain easy. We've built leading infrastructure in the space, powering over $105 billion in transactions for tens of millions of users in 99% of countries worldwide. The A",
       "extra": {},
       "signals": [
         {
@@ -164865,7 +165323,7 @@
       "posted_at": null,
       "first_seen_at": "2026-12-27T16:49:17Z",
       "deadline": null,
-      "snippet": "Tags: Web3 Jobs • Cryptocurrency Security Jobs • Blockchain Sysadmin Jobs • Web3 Remote Jobs • Web3 Full Time Jobs • Cryptocurrency Web3 Jobs About Plasma Plasma is building the primary account for global money. Money used to belong to a country. Increasingly, it belongs to a person or business moving through many countries. People and businesses now earn, spend, save, hire and invest across borders. Traditional banks cannot serve this new world. Our first product, Plasma One",
+      "snippet": "Tags: Web3 Jobs • Web3 Security Jobs • Blockchain Sysadmin Jobs • Web3 Remote Jobs • Cryptocurrency Full Time Jobs • Blockchain Web3 Jobs About Plasma Plasma is building the primary account for global money. Money used to belong to a country. Increasingly, it belongs to a person or business moving through many countries. People and businesses now earn, spend, save, hire and invest across borders. Traditional banks cannot serve this new world. Our first product, Plasma One, is",
       "extra": {},
       "signals": [
         {
@@ -164940,7 +165398,7 @@
       "posted_at": null,
       "first_seen_at": "2026-12-27T16:49:17Z",
       "deadline": null,
-      "snippet": "Tags: Web3 Jobs • Web3 Manager Jobs • Blockchain Security Jobs • Cryptocurrency Quantum Jobs • Web3 Full Time Jobs • Cryptocurrency Web3 Jobs Position SummaryDeloitte is seeking a Cyber Digital Trust & Privacy Post-Quantum Cryptography (PQC) Senior Manager to lead post-quantum cryptography (PQC) and public key infrastructure (PKI) engagements from scoping through delivery. In this role, you will guide client leaders through cryptographic risk, public key infrastructure modern",
+      "snippet": "Tags: Web3 Jobs • Cryptocurrency Manager Jobs • Cryptocurrency Security Jobs • Web3 Quantum Jobs • Blockchain Full Time Jobs • Web3 Web3 Jobs Position SummaryDeloitte is seeking a Cyber Digital Trust & Privacy Post-Quantum Cryptography (PQC) Senior Manager to lead post-quantum cryptography (PQC) and public key infrastructure (PKI) engagements from scoping through delivery. In this role, you will guide client leaders through cryptographic risk, public key infrastructure modern",
       "extra": {},
       "signals": [
         {
@@ -165010,7 +165468,7 @@
       "posted_at": null,
       "first_seen_at": "2026-12-27T21:15:51Z",
       "deadline": null,
-      "snippet": "Tags: Web3 Jobs • Blockchain Sales Jobs • Cryptocurrency Executive Jobs • Blockchain Full Time Jobs • Cryptocurrency Web3 Jobs • Cryptocurrency Finance Jobs • Blockchain Stablecoin Jobs Join a team of engineers and cryptographers building the infrastructure behind the next generation of financial systems. We're hiring a VP Sales, US to open and grow our most important market. You'll source, run, and close new business with banks, fintechs, exchanges, and digital asset busines",
+      "snippet": "Tags: Web3 Jobs • Blockchain Sales Jobs • Web3 Executive Jobs • Blockchain Full Time Jobs • Cryptocurrency Web3 Jobs • Cryptocurrency Finance Jobs • Web3 Stablecoin Jobs Join a team of engineers and cryptographers building the infrastructure behind the next generation of financial systems. We're hiring a VP Sales, US to open and grow our most important market. You'll source, run, and close new business with banks, fintechs, exchanges, and digital asset businesses across the U",
       "extra": {},
       "signals": [
         {
@@ -165182,7 +165640,7 @@
       "posted_at": null,
       "first_seen_at": "2026-12-28T08:50:08Z",
       "deadline": null,
-      "snippet": "Tags: Web3 Jobs • Web3 Senior Jobs • Web3 Full Stack Jobs • Blockchain Engineering Jobs • Web3 Full Time Jobs • Blockchain Web3 Jobs Orthogonal is the discovery, orchestration, and payment layer for the internet. Through a single integration, agents can discover new capabilities, access services instantly, and pay for them seamlessly. Founded by a team that built at the intersection of payments, APIs, infrastructure, and AI at Coinbase, Vercel, Google, and Amazon Robotics. We",
+      "snippet": "Tags: Web3 Jobs • Blockchain Senior Jobs • Blockchain Full Stack Jobs • Cryptocurrency Engineering Jobs • Cryptocurrency Full Time Jobs • Blockchain Web3 Jobs Orthogonal is the discovery, orchestration, and payment layer for the internet. Through a single integration, agents can discover new capabilities, access services instantly, and pay for them seamlessly. Founded by a team that built at the intersection of payments, APIs, infrastructure, and AI at Coinbase, Vercel, Googl",
       "extra": {},
       "signals": [
         {
@@ -165257,7 +165715,7 @@
       "posted_at": null,
       "first_seen_at": "2026-12-28T08:50:08Z",
       "deadline": null,
-      "snippet": "Tags: Web3 Jobs • Cryptocurrency Aml Jobs • Blockchain Compliance Jobs • Web3 Risk Jobs • Web3 Full Time Jobs • Web3 Web3 Jobs #### About the role Our Financial Crime team blends regulatory expertise with data-driven thinking to make sure our products meet legal and policy requirements and deliver real value to customers. In a fast-moving, digital environment, they stay one step ahead by finding smart, scalable ways to prevent financial crime. We're looking for an innovative ",
+      "snippet": "Tags: Web3 Jobs • Blockchain Aml Jobs • Blockchain Compliance Jobs • Blockchain Risk Jobs • Web3 Full Time Jobs • Cryptocurrency Web3 Jobs #### About the role Our Financial Crime team blends regulatory expertise with data-driven thinking to make sure our products meet legal and policy requirements and deliver real value to customers. In a fast-moving, digital environment, they stay one step ahead by finding smart, scalable ways to prevent financial crime. We're looking for an",
       "extra": {},
       "signals": [
         {
@@ -165393,6 +165851,226 @@
         "http_status": 403,
         "final_url": "https://himalayas.app/companies/motive/jobs/smb-account-manager-spanish?utm_source=api",
         "checked_at": "2026-12-23T19:17:29Z",
+        "self_hosted": false
+      }
+    },
+    {
+      "id": "e743ad322dbcc7f3",
+      "source": "cryptojobslist",
+      "category": "job",
+      "title": "Senior Manager, Internal Audit (SOC & Technology Assurance)",
+      "company": "BitGo",
+      "audience": "skilled",
+      "competition": null,
+      "audience_locked": false,
+      "url": "https://cryptojobslist.com/jobs/senior-manager-internal-audit-soc-palo-alto-california-united-states-at-bitgo",
+      "apply_url": null,
+      "location_raw": "Palo Alto, California, United States; Sioux Falls, South Dakota, United States",
+      "social": false,
+      "nigeria_ok": true,
+      "remote": true,
+      "payment_rails": [
+        "CRYPTO"
+      ],
+      "payment_protection": "platform",
+      "salary": null,
+      "posted_at": null,
+      "first_seen_at": "2026-12-29T10:30:39Z",
+      "deadline": null,
+      "snippet": "Tags: Web3 Jobs • Cryptocurrency Manager Jobs • Web3 Auditor Jobs • Web3 Security Jobs • Web3 Full Time Jobs • Blockchain Web3 Jobs BitGo (NYSE: BTGO) is the digital asset infrastructure company delivering custody, wallets, staking, trading, financing, stablecoins, and settlement services from regulated cold storage. Since 2013, BitGo has focused on accelerating the transition of the financial system to a digital asset economy. BitGo maintains a global presence and multiple r",
+      "extra": {},
+      "signals": [
+        {
+          "id": "WK_NO_NAMED_HUMAN",
+          "severity": "weak",
+          "evidence": "No named person, company email or address"
+        },
+        {
+          "id": "PS_ESTABLISHED_BOARD",
+          "severity": "positive",
+          "support": 1,
+          "evidence": "cryptojobslist"
+        }
+      ],
+      "tier": "unverified",
+      "review": {
+        "status": "pending",
+        "by": null,
+        "at": null,
+        "note": null
+      },
+      "score": {
+        "total": 7,
+        "components": {
+          "currency": 4,
+          "protection": 1,
+          "international": 2,
+          "pay_quality": 0,
+          "freshness": 0,
+          "trending": 0,
+          "ease": 0,
+          "tier": 0
+        }
+      },
+      "sources_seen": [
+        "cryptojobslist"
+      ],
+      "duplicate_of": null,
+      "status": "active",
+      "evidence": {
+        "domain": "cryptojobslist.com",
+        "registered_at": "2017-09-27T19:50:55Z",
+        "age_days": 3373,
+        "registrar": "Porkbun LLC",
+        "resolves": true,
+        "http_status": 206,
+        "final_url": "https://cryptojobslist.com/jobs/mobile-engineer-new-york-at-fin",
+        "checked_at": "2026-12-23T19:17:32Z",
+        "self_hosted": false
+      }
+    },
+    {
+      "id": "02265efce479e876",
+      "source": "cryptojobslist",
+      "category": "job",
+      "title": "Senior Auditor, SOC & Internal Audit",
+      "company": "BitGo",
+      "audience": "skilled",
+      "competition": null,
+      "audience_locked": false,
+      "url": "https://cryptojobslist.com/jobs/senior-auditor-soc-internal-audit-sioux-falls-south-dakota-united-states-at-bitgo",
+      "apply_url": null,
+      "location_raw": "Sioux Falls, South Dakota, United States",
+      "social": false,
+      "nigeria_ok": true,
+      "remote": true,
+      "payment_rails": [
+        "CRYPTO"
+      ],
+      "payment_protection": "platform",
+      "salary": null,
+      "posted_at": null,
+      "first_seen_at": "2026-12-29T10:30:39Z",
+      "deadline": null,
+      "snippet": "Tags: Web3 Jobs • Cryptocurrency Auditor Jobs • Blockchain Manager Jobs • Web3 Security Jobs • Blockchain Full Time Jobs • Cryptocurrency Web3 Jobs BitGo (NYSE: BTGO) is the digital asset infrastructure company delivering custody, wallets, staking, trading, financing, stablecoins, and settlement services from regulated cold storage. Since 2013, BitGo has focused on accelerating the transition of the financial system to a digital asset economy. BitGo maintains a global presenc",
+      "extra": {},
+      "signals": [
+        {
+          "id": "WK_NO_NAMED_HUMAN",
+          "severity": "weak",
+          "evidence": "No named person, company email or address"
+        },
+        {
+          "id": "PS_ESTABLISHED_BOARD",
+          "severity": "positive",
+          "support": 1,
+          "evidence": "cryptojobslist"
+        }
+      ],
+      "tier": "unverified",
+      "review": {
+        "status": "pending",
+        "by": null,
+        "at": null,
+        "note": null
+      },
+      "score": {
+        "total": 7,
+        "components": {
+          "currency": 4,
+          "protection": 1,
+          "international": 2,
+          "pay_quality": 0,
+          "freshness": 0,
+          "trending": 0,
+          "ease": 0,
+          "tier": 0
+        }
+      },
+      "sources_seen": [
+        "cryptojobslist"
+      ],
+      "duplicate_of": null,
+      "status": "active",
+      "evidence": {
+        "domain": "cryptojobslist.com",
+        "registered_at": "2017-09-27T19:50:55Z",
+        "age_days": 3373,
+        "registrar": "Porkbun LLC",
+        "resolves": true,
+        "http_status": 206,
+        "final_url": "https://cryptojobslist.com/jobs/mobile-engineer-new-york-at-fin",
+        "checked_at": "2026-12-23T19:17:32Z",
+        "self_hosted": false
+      }
+    },
+    {
+      "id": "f27ceca56efb3718",
+      "source": "cryptojobslist",
+      "category": "job",
+      "title": "Quantitative Developer, Crypto Market-Making",
+      "company": "Moonward Capital",
+      "audience": "skilled",
+      "competition": null,
+      "audience_locked": false,
+      "url": "https://cryptojobslist.com/jobs/quantitative-developer-crypto-remote-at-moonward-capital",
+      "apply_url": null,
+      "location_raw": null,
+      "social": false,
+      "nigeria_ok": null,
+      "remote": true,
+      "payment_rails": [
+        "CRYPTO"
+      ],
+      "payment_protection": "platform",
+      "salary": null,
+      "posted_at": null,
+      "first_seen_at": "2026-12-29T10:30:39Z",
+      "deadline": null,
+      "snippet": "Tags: Web3 Jobs • Cryptocurrency Developer Jobs • Blockchain Remote Jobs • Web3 Full Time Jobs About the job Own crypto market making at Moonward Capital. Remote, full-time. Salary plus performance-based compensation. About Moonward Moonward Capital builds its own algorithmic trading software for digital assets and runs quantitative strategies on crypto perpetual futures at centralized exchanges. The role We want a quantitative developer who has built market-making strategies",
+      "extra": {},
+      "signals": [
+        {
+          "id": "PS_ESTABLISHED_BOARD",
+          "severity": "positive",
+          "support": 1,
+          "evidence": "cryptojobslist"
+        }
+      ],
+      "tier": "unverified",
+      "review": {
+        "status": "pending",
+        "by": null,
+        "at": null,
+        "note": null
+      },
+      "score": {
+        "total": 7,
+        "components": {
+          "currency": 4,
+          "protection": 1,
+          "international": 2,
+          "pay_quality": 0,
+          "freshness": 0,
+          "trending": 0,
+          "ease": 0,
+          "tier": 0
+        }
+      },
+      "sources_seen": [
+        "cryptojobslist"
+      ],
+      "duplicate_of": null,
+      "status": "active",
+      "evidence": {
+        "domain": "cryptojobslist.com",
+        "registered_at": "2017-09-27T19:50:55Z",
+        "age_days": 3373,
+        "registrar": "Porkbun LLC",
+        "resolves": true,
+        "http_status": 206,
+        "final_url": "https://cryptojobslist.com/jobs/mobile-engineer-new-york-at-fin",
+        "checked_at": "2026-12-23T19:17:32Z",
         "self_hosted": false
       }
     },
@@ -183840,13 +184518,13 @@
         "note": null
       },
       "score": {
-        "total": 5,
+        "total": 4,
         "components": {
           "currency": 0,
           "protection": 1,
           "international": 2,
           "pay_quality": 0,
-          "freshness": 2,
+          "freshness": 1,
           "trending": 0,
           "ease": 0,
           "tier": 0
@@ -184031,6 +184709,361 @@
         "http_status": 403,
         "final_url": "https://himalayas.app/companies/motive/jobs/smb-account-manager-spanish?utm_source=api",
         "checked_at": "2026-12-23T19:17:29Z",
+        "self_hosted": false
+      }
+    },
+    {
+      "id": "b9a92454dd381640",
+      "source": "himalayas",
+      "category": "job",
+      "title": "R E M O T O ! / Claro Crosseling / Turno Tarde /Gana S/1830 - Trabaja desde casa",
+      "company": "MDY",
+      "audience": "unknown",
+      "competition": null,
+      "audience_locked": false,
+      "url": "https://himalayas.app/companies/mdy/jobs/r-e-m-o-t-o-claro-crosseling-turno-tarde-gana-s-1830-trabaja-desde-casa-6919086989?utm_source=api",
+      "apply_url": null,
+      "location_raw": "Peru",
+      "social": false,
+      "nigeria_ok": null,
+      "remote": true,
+      "payment_rails": [
+        "PEN"
+      ],
+      "payment_protection": "platform",
+      "salary": {
+        "min": 1830,
+        "max": 1830,
+        "currency": "PEN",
+        "period": "monthly"
+      },
+      "posted_at": null,
+      "first_seen_at": "2026-12-29T10:30:36Z",
+      "deadline": null,
+      "snippet": "¡BUSCAMOS EL MEJOR TALENTO! ÚNETE AL EQUIPO DE CLARO PERÚ Somos MDY , Call Center con más de 28 años en el rubro de las Telecomunicaciones. FUNCIONES Responder las llamadas, brindar información y cerrar ventas sobre los servicios de Claro Perú REQUISITOS: Equipo propio para trabajar desde casa: Laptop o PC + Headset + Camara web Memoria Ram 8 GB + Windows 11 pro + Procesador Intel de 6ta gen (i3 - i5 - i7) HORARIO - FULL TIME PM: Lunes a Domingos:12 pm - 9 pm / 1 pm - 10 pm D",
+      "extra": {
+        "guid": "https://himalayas.app/companies/mdy/jobs/r-e-m-o-t-o-claro-crosseling-turno-tarde-gana-s-1830-trabaja-desde-casa-6919086989",
+        "timezones": [
+          -5
+        ]
+      },
+      "signals": [
+        {
+          "id": "WK_ONLY_WHATSAPP",
+          "severity": "weak",
+          "evidence": "WhatsApp"
+        },
+        {
+          "id": "WK_NO_NAMED_HUMAN",
+          "severity": "weak",
+          "evidence": "No named person, company email or address"
+        },
+        {
+          "id": "PS_ESTABLISHED_BOARD",
+          "severity": "positive",
+          "support": 1,
+          "evidence": "himalayas"
+        },
+        {
+          "id": "PS_DISCLOSED_PAY",
+          "severity": "positive",
+          "support": 1,
+          "evidence": "salary"
+        }
+      ],
+      "tier": "screened",
+      "review": {
+        "status": "pending",
+        "by": null,
+        "at": null,
+        "note": null
+      },
+      "score": {
+        "total": 5,
+        "components": {
+          "currency": 0,
+          "protection": 1,
+          "international": 2,
+          "pay_quality": 1,
+          "freshness": 0,
+          "trending": 0,
+          "ease": 0,
+          "tier": 1
+        }
+      },
+      "sources_seen": [
+        "himalayas"
+      ],
+      "duplicate_of": null,
+      "status": "active",
+      "evidence": {
+        "domain": "himalayas.app",
+        "registered_at": "2020-04-27T11:32:29.351Z",
+        "age_days": 2431,
+        "registrar": "Namecheap Inc.",
+        "resolves": true,
+        "http_status": 403,
+        "final_url": "https://himalayas.app/companies/motive/jobs/smb-account-manager-spanish?utm_source=api",
+        "checked_at": "2026-12-23T19:17:29Z",
+        "self_hosted": false
+      }
+    },
+    {
+      "id": "1e4b8f8f3202b702",
+      "source": "himalayas",
+      "category": "job",
+      "title": "Staff Software Engineer - Backend",
+      "company": "Agiloft",
+      "audience": "skilled",
+      "competition": null,
+      "audience_locked": false,
+      "url": "https://himalayas.app/companies/agiloft/jobs/staff-software-engineer-backend-4161993409?utm_source=api",
+      "apply_url": null,
+      "location_raw": "Canada",
+      "social": false,
+      "nigeria_ok": true,
+      "remote": true,
+      "payment_rails": [
+        "unknown"
+      ],
+      "payment_protection": "platform",
+      "salary": {
+        "min": null,
+        "max": null,
+        "currency": null,
+        "period": "annual"
+      },
+      "posted_at": "2026-12-23T00:40:20Z",
+      "first_seen_at": "2026-12-29T10:30:36Z",
+      "deadline": null,
+      "snippet": "As the most trusted global leader in data-first contract lifecycle management (CLM) software, Agiloft helps organizations manage the end-to-end process of proposing, negotiating, signing, and leveraging contracts using our flexible Data-first Agreement Platform (DAP). With contract data as the foundation, customers quickly and collaboratively reach agreement and leverage contract visibility to thrive with competitive advantage. Employing powerful, pragmatic artificial intelli",
+      "extra": {
+        "guid": "https://himalayas.app/companies/agiloft/jobs/staff-software-engineer-backend-4161993409",
+        "timezones": [
+          -7,
+          -6,
+          -5,
+          -4,
+          -3.5
+        ]
+      },
+      "signals": [
+        {
+          "id": "WK_NO_NAMED_HUMAN",
+          "severity": "weak",
+          "evidence": "No named person, company email or address"
+        },
+        {
+          "id": "PS_ESTABLISHED_BOARD",
+          "severity": "positive",
+          "support": 1,
+          "evidence": "himalayas"
+        },
+        {
+          "id": "PS_DISCLOSED_PAY",
+          "severity": "positive",
+          "support": 1,
+          "evidence": "salary"
+        }
+      ],
+      "tier": "screened",
+      "review": {
+        "status": "pending",
+        "by": null,
+        "at": null,
+        "note": null
+      },
+      "score": {
+        "total": 5,
+        "components": {
+          "currency": 0,
+          "protection": 1,
+          "international": 2,
+          "pay_quality": 0,
+          "freshness": 0,
+          "trending": 1,
+          "ease": 0,
+          "tier": 1
+        }
+      },
+      "sources_seen": [
+        "himalayas",
+        "remoteok"
+      ],
+      "duplicate_of": null,
+      "status": "active",
+      "evidence": {
+        "domain": "himalayas.app",
+        "registered_at": "2020-04-27T11:32:29.351Z",
+        "age_days": 2431,
+        "registrar": "Namecheap Inc.",
+        "resolves": true,
+        "http_status": 403,
+        "final_url": "https://himalayas.app/companies/motive/jobs/smb-account-manager-spanish?utm_source=api",
+        "checked_at": "2026-12-23T19:17:29Z",
+        "self_hosted": false
+      }
+    },
+    {
+      "id": "f9d998fd3f9ebd98",
+      "source": "remoteok",
+      "category": "job",
+      "title": "Senior Network Success Manager",
+      "company": "Salsify",
+      "audience": "skilled",
+      "competition": null,
+      "audience_locked": false,
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-network-success-manager-salsify-1139539",
+      "apply_url": null,
+      "location_raw": "US Only",
+      "social": false,
+      "nigeria_ok": null,
+      "remote": true,
+      "payment_rails": [
+        "unknown"
+      ],
+      "payment_protection": "platform",
+      "salary": {
+        "min": null,
+        "max": null,
+        "currency": null,
+        "period": "year"
+      },
+      "posted_at": "2026-12-28T10:20:22Z",
+      "first_seen_at": "2026-12-29T10:30:37Z",
+      "deadline": null,
+      "snippet": "Come join a company who is a key leader in the industry scaling the next core commerce infrastructure and on the path from $100M to $500M! Founded in 2012, Salsify helps brand manufacturers, distributors, and retailers in over 80 countries collaborate to win on the digital shelf. As the market leader globally, our products are shopper-centric, frictionless, and create memorable commerce experiences. Our products provide a competitive edge through experiences that improve bran",
+      "extra": {
+        "id": "1139539",
+        "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-network-success-manager-salsify-1139539"
+      },
+      "signals": [
+        {
+          "id": "PS_ESTABLISHED_BOARD",
+          "severity": "positive",
+          "support": 1,
+          "evidence": "remoteok"
+        },
+        {
+          "id": "PS_DISCLOSED_PAY",
+          "severity": "positive",
+          "support": 1,
+          "evidence": "salary"
+        }
+      ],
+      "tier": "screened",
+      "review": {
+        "status": "pending",
+        "by": null,
+        "at": null,
+        "note": null
+      },
+      "score": {
+        "total": 5,
+        "components": {
+          "currency": 0,
+          "protection": 1,
+          "international": 2,
+          "pay_quality": 0,
+          "freshness": 1,
+          "trending": 0,
+          "ease": 0,
+          "tier": 1
+        }
+      },
+      "sources_seen": [
+        "remoteok"
+      ],
+      "duplicate_of": null,
+      "status": "active",
+      "evidence": {
+        "domain": "remoteok.com",
+        "registered_at": "2014-10-16T05:22:57Z",
+        "age_days": 4451,
+        "registrar": "NameCheap, Inc.",
+        "resolves": true,
+        "http_status": 200,
+        "final_url": "https://remoteOK.com/remote-jobs/remote-senior-data-scientist-go-to-market-strategy-transformation-red-hat-1139424",
+        "checked_at": "2026-12-23T19:17:27Z",
+        "self_hosted": false
+      }
+    },
+    {
+      "id": "14785a498f56af04",
+      "source": "weworkremotely",
+      "category": "job",
+      "title": "Tax Preparer",
+      "company": "Elite Tax Solutions",
+      "audience": "unknown",
+      "competition": null,
+      "audience_locked": false,
+      "url": "https://weworkremotely.com/remote-jobs/elite-tax-solutions-tax-preparer?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+      "apply_url": null,
+      "location_raw": "USA Only",
+      "social": false,
+      "nigeria_ok": false,
+      "remote": true,
+      "payment_rails": [
+        "unknown"
+      ],
+      "payment_protection": "platform",
+      "salary": null,
+      "posted_at": "2026-12-29T07:00:58Z",
+      "first_seen_at": "2026-12-29T10:30:38Z",
+      "deadline": "2027-01-28T07:00:58Z",
+      "snippet": "Headquarters: Myrtle Point, Oregon Job Description Job Description Remote Tax Preparer – Active PTIN Required Company: Elite Tax Solutions LLC Location: Nationwide – Remote Job Type: Seasonal, Independent Contractor (1099) Compensation: Competitive commission-based revenue split Now Hiring for the 2027 Tax Season! Elite Tax Solutions LLC is expanding and seeking motivated, knowledgeable, and experienced tax preparers who want to grow their businesses while working independent",
+      "extra": {
+        "category": "Management and Finance",
+        "type": "Full-Time",
+        "country": ""
+      },
+      "signals": [
+        {
+          "id": "WK_NO_NAMED_HUMAN",
+          "severity": "weak",
+          "evidence": "No named person, company email or address"
+        },
+        {
+          "id": "PS_ESTABLISHED_BOARD",
+          "severity": "positive",
+          "support": 1,
+          "evidence": "weworkremotely"
+        }
+      ],
+      "tier": "unverified",
+      "review": {
+        "status": "pending",
+        "by": null,
+        "at": null,
+        "note": null
+      },
+      "score": {
+        "total": 5,
+        "components": {
+          "currency": 0,
+          "protection": 1,
+          "international": 2,
+          "pay_quality": 0,
+          "freshness": 2,
+          "trending": 0,
+          "ease": 0,
+          "tier": 0
+        }
+      },
+      "sources_seen": [
+        "weworkremotely"
+      ],
+      "duplicate_of": null,
+      "status": "active",
+      "evidence": {
+        "domain": "weworkremotely.com",
+        "registered_at": "2013-09-25T02:24:59Z",
+        "age_days": 4837,
+        "registrar": "1API GmbH",
+        "resolves": true,
+        "http_status": 200,
+        "final_url": "https://weworkremotely.com/remote-jobs/fiserv-technical-consultant?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+        "checked_at": "2026-12-23T19:17:26Z",
         "self_hosted": false
       }
     },
@@ -203990,7 +205023,7 @@
         "remoteok"
       ],
       "duplicate_of": null,
-      "status": "active",
+      "status": "expired",
       "evidence": {
         "domain": "remoteok.com",
         "registered_at": "2014-10-16T05:22:57Z",
@@ -204435,7 +205468,7 @@
         "remoteok"
       ],
       "duplicate_of": null,
-      "status": "active",
+      "status": "expired",
       "evidence": {
         "domain": "remoteok.com",
         "registered_at": "2014-10-16T05:22:57Z",
@@ -204519,7 +205552,7 @@
         "remoteok"
       ],
       "duplicate_of": null,
-      "status": "active",
+      "status": "expired",
       "evidence": {
         "domain": "remoteok.com",
         "registered_at": "2014-10-16T05:22:57Z",
@@ -204608,7 +205641,7 @@
         "remoteok"
       ],
       "duplicate_of": null,
-      "status": "active",
+      "status": "expired",
       "evidence": {
         "domain": "remoteok.com",
         "registered_at": "2014-10-16T05:22:57Z",
@@ -386270,7 +387303,7 @@
       "posted_at": null,
       "first_seen_at": "2026-10-20T11:08:39Z",
       "deadline": null,
-      "snippet": "Tags: Web3 Jobs • Cryptocurrency Security Jobs • Blockchain Smart Contract Jobs • Blockchain Backend Jobs • Cryptocurrency Rust Jobs • Cryptocurrency Web3 Jobs About the Company Founded in 2018 by professors of Yale University and Columbia University, CertiK is a pioneer in blockchain security, utilizing best-in-class AI technology to secure and monitor blockchain protocols and smart contracts. CertiK’s mission is to secure the cyber world. Starting with blockchain, CertiK ap",
+      "snippet": "Tags: Web3 Jobs • Cryptocurrency Security Jobs • Blockchain Smart Contract Jobs • Cryptocurrency Backend Jobs • Blockchain Rust Jobs • Web3 Web3 Jobs About the Company Founded in 2018 by professors of Yale University and Columbia University, CertiK is a pioneer in blockchain security, utilizing best-in-class AI technology to secure and monitor blockchain protocols and smart contracts. CertiK’s mission is to secure the cyber world. Starting with blockchain, CertiK applies cutt",
       "extra": {},
       "signals": [
         {
@@ -386420,7 +387453,7 @@
       "posted_at": null,
       "first_seen_at": "2026-10-20T11:08:39Z",
       "deadline": null,
-      "snippet": "Tags: Web3 Jobs • Web3 Internship Jobs • Web3 Security Jobs • Cryptocurrency Research Jobs • Web3 Web3 Jobs • Cryptocurrency Remote Jobs About CertiK One of the fastest-growing and most trusted companies in blockchain security, CertiK is a true market leader. To date, CertiK has worked with over 3,200 Enterprise clients, secured over $310 billion worth of digital assets, and has detected over 60,000 vulnerabilities in blockchain code. Our clients include leading projects such",
+      "snippet": "Tags: Web3 Jobs • Web3 Internship Jobs • Blockchain Security Jobs • Blockchain Research Jobs • Cryptocurrency Web3 Jobs • Cryptocurrency Remote Jobs About CertiK One of the fastest-growing and most trusted companies in blockchain security, CertiK is a true market leader. To date, CertiK has worked with over 3,200 Enterprise clients, secured over $310 billion worth of digital assets, and has detected over 60,000 vulnerabilities in blockchain code. Our clients include leading p",
       "extra": {},
       "signals": [
         {
@@ -473057,7 +474090,7 @@
       "posted_at": null,
       "first_seen_at": "2026-12-19T16:37:23Z",
       "deadline": null,
-      "snippet": "Tags: Web3 Jobs • Web3 Senior Jobs • Cryptocurrency Backend Jobs • Web3 Golang Jobs • Cryptocurrency Remote Jobs • Web3 Full Time Jobs • Blockchain Web3 Jobs As a Senior Software Engineer on the Onboarding team, you'll build the systems that power user onboarding and KYC across every Coinbase product and market. This team enables Coinbase to launch in new countries and ship new products quickly while meeting compliance and regulatory requirements. You'll own backend services ",
+      "snippet": "Tags: Web3 Jobs • Cryptocurrency Senior Jobs • Blockchain Backend Jobs • Web3 Golang Jobs • Web3 Remote Jobs • Blockchain Full Time Jobs • Cryptocurrency Web3 Jobs As a Senior Software Engineer on the Onboarding team, you'll build the systems that power user onboarding and KYC across every Coinbase product and market. This team enables Coinbase to launch in new countries and ship new products quickly while meeting compliance and regulatory requirements. You'll own backend ser",
       "extra": {},
       "signals": [
         {
@@ -485146,7 +486179,7 @@
       "posted_at": null,
       "first_seen_at": "2026-12-27T21:15:51Z",
       "deadline": null,
-      "snippet": "Tags: Web3 Jobs • Web3 SRE Jobs • Web3 Infrastructure Jobs • Cryptocurrency Security Jobs • Web3 Remote Jobs • Cryptocurrency Full Time Jobs • Blockchain Web3 Jobs We are searching for a staff network engineer to help the IT Ops organization raise the bar on quality, security, and user experience across our global network footprint. You will partner with Security, Infrastructure, and System Engineering teams to set the architectural direction for how our networks, firewalls, ",
+      "snippet": "Tags: Web3 Jobs • Cryptocurrency SRE Jobs • Web3 Infrastructure Jobs • Cryptocurrency Security Jobs • Blockchain Remote Jobs • Cryptocurrency Full Time Jobs • Cryptocurrency Web3 Jobs We are searching for a staff network engineer to help the IT Ops organization raise the bar on quality, security, and user experience across our global network footprint. You will partner with Security, Infrastructure, and System Engineering teams to set the architectural direction for how our n",
       "extra": {},
       "signals": [
         {
@@ -485502,7 +486535,7 @@
       "posted_at": null,
       "first_seen_at": "2026-12-28T01:21:32Z",
       "deadline": null,
-      "snippet": "Tags: Web3 Jobs • Web3 Research Jobs • Web3 Engineering Jobs • Web3 Smart Contract Jobs • Blockchain Security Jobs • Cryptocurrency Remote Jobs • Web3 Web3 Jobs Why us? Blockchain technology is enabling a rapidly-growing era of innovation for the digital world. It is crucial that blockchain code such as protocols and smart contracts are provably secure and correct. Once deployed, they are public and cannot be changed. Vulnerabilities and bugs in such programs regularly put mi",
+      "snippet": "Tags: Web3 Jobs • Web3 Research Jobs • Cryptocurrency Engineering Jobs • Cryptocurrency Smart Contract Jobs • Cryptocurrency Security Jobs • Cryptocurrency Remote Jobs • Blockchain Web3 Jobs Why us? Blockchain technology is enabling a rapidly-growing era of innovation for the digital world. It is crucial that blockchain code such as protocols and smart contracts are provably secure and correct. Once deployed, they are public and cannot be changed. Vulnerabilities and bugs in ",
       "extra": {},
       "signals": [
         {
@@ -487507,6 +488540,471 @@
         "guid": "https://himalayas.app/companies/supersub/jobs/managed-soc-analyst-tier-1-english-managed-cloud-services-fully-remote",
         "timezones": [
           2
+        ]
+      },
+      "signals": [
+        {
+          "id": "WK_NO_NAMED_HUMAN",
+          "severity": "weak",
+          "evidence": "No named person, company email or address"
+        },
+        {
+          "id": "PS_ESTABLISHED_BOARD",
+          "severity": "positive",
+          "support": 1,
+          "evidence": "himalayas"
+        },
+        {
+          "id": "PS_DISCLOSED_PAY",
+          "severity": "positive",
+          "support": 1,
+          "evidence": "salary"
+        }
+      ],
+      "tier": "screened",
+      "review": {
+        "status": "pending",
+        "by": null,
+        "at": null,
+        "note": null
+      },
+      "score": {
+        "total": 4,
+        "components": {
+          "currency": 0,
+          "protection": 1,
+          "international": 2,
+          "pay_quality": 0,
+          "freshness": 0,
+          "trending": 0,
+          "ease": 0,
+          "tier": 1
+        }
+      },
+      "sources_seen": [
+        "himalayas"
+      ],
+      "duplicate_of": null,
+      "status": "active",
+      "evidence": {
+        "domain": "himalayas.app",
+        "registered_at": "2020-04-27T11:32:29.351Z",
+        "age_days": 2431,
+        "registrar": "Namecheap Inc.",
+        "resolves": true,
+        "http_status": 403,
+        "final_url": "https://himalayas.app/companies/motive/jobs/smb-account-manager-spanish?utm_source=api",
+        "checked_at": "2026-12-23T19:17:29Z",
+        "self_hosted": false
+      }
+    },
+    {
+      "id": "9dc8c67def1b69f1",
+      "source": "himalayas",
+      "category": "job",
+      "title": "Security Engineer",
+      "company": "WRS Health",
+      "audience": "skilled",
+      "competition": null,
+      "audience_locked": false,
+      "url": "https://himalayas.app/companies/wrs-health/jobs/security-engineer-4930776637?utm_source=api",
+      "apply_url": null,
+      "location_raw": "Brazil",
+      "social": false,
+      "nigeria_ok": null,
+      "remote": true,
+      "payment_rails": [
+        "unknown"
+      ],
+      "payment_protection": "platform",
+      "salary": {
+        "min": null,
+        "max": null,
+        "currency": null,
+        "period": "annual"
+      },
+      "posted_at": null,
+      "first_seen_at": "2026-12-29T10:30:36Z",
+      "deadline": null,
+      "snippet": "About WRS Health WRS Health builds an Electronic Health Records (EHR) system that medical practices rely on every day to care for patients. Our platform runs on Linux servers in AWS with a PHP application stack, and it holds some of the most sensitive data there is: protected health information. We are now investing heavily in AI agents that work alongside clinicians and staff. That shift opens new ground for our product and new attack surfaces for our security program. We ar",
+      "extra": {
+        "guid": "https://himalayas.app/companies/wrs-health/jobs/security-engineer-4930776637",
+        "timezones": [
+          -5,
+          -4,
+          -3,
+          -2
+        ]
+      },
+      "signals": [
+        {
+          "id": "WK_NO_NAMED_HUMAN",
+          "severity": "weak",
+          "evidence": "No named person, company email or address"
+        },
+        {
+          "id": "PS_ESTABLISHED_BOARD",
+          "severity": "positive",
+          "support": 1,
+          "evidence": "himalayas"
+        },
+        {
+          "id": "PS_DISCLOSED_PAY",
+          "severity": "positive",
+          "support": 1,
+          "evidence": "salary"
+        }
+      ],
+      "tier": "screened",
+      "review": {
+        "status": "pending",
+        "by": null,
+        "at": null,
+        "note": null
+      },
+      "score": {
+        "total": 4,
+        "components": {
+          "currency": 0,
+          "protection": 1,
+          "international": 2,
+          "pay_quality": 0,
+          "freshness": 0,
+          "trending": 0,
+          "ease": 0,
+          "tier": 1
+        }
+      },
+      "sources_seen": [
+        "himalayas"
+      ],
+      "duplicate_of": null,
+      "status": "active",
+      "evidence": {
+        "domain": "himalayas.app",
+        "registered_at": "2020-04-27T11:32:29.351Z",
+        "age_days": 2431,
+        "registrar": "Namecheap Inc.",
+        "resolves": true,
+        "http_status": 403,
+        "final_url": "https://himalayas.app/companies/motive/jobs/smb-account-manager-spanish?utm_source=api",
+        "checked_at": "2026-12-23T19:17:29Z",
+        "self_hosted": false
+      }
+    },
+    {
+      "id": "550235d9c6c81541",
+      "source": "himalayas",
+      "category": "job",
+      "title": "R.E.M.O.T.O Asesor de Cross Selling y ATC /Full Time/Comisiones ilimitadas - Lim",
+      "company": "MDY",
+      "audience": "unknown",
+      "competition": null,
+      "audience_locked": false,
+      "url": "https://himalayas.app/companies/mdy/jobs/r-e-m-o-t-o-asesor-de-cross-selling-y-atc-full-time-comisiones-ilimitadas-lim?utm_source=api",
+      "apply_url": null,
+      "location_raw": "Peru",
+      "social": false,
+      "nigeria_ok": null,
+      "remote": true,
+      "payment_rails": [
+        "unknown"
+      ],
+      "payment_protection": "platform",
+      "salary": {
+        "min": null,
+        "max": null,
+        "currency": null,
+        "period": "annual"
+      },
+      "posted_at": null,
+      "first_seen_at": "2026-12-29T10:30:36Z",
+      "deadline": null,
+      "snippet": "Somos MDY , empresa Call Center con 29 años en el rubro de las Telecomunicaciones, actualmente buscamos: Teleoperadores telefónicos para nuestra campaña CLARO CROSSELING Y ATC para sumarse a su equipo de trabajo en modalidad FULL TIME – TURNO TARDE 12:00 pm a 9:00 pm y 1:00 pm a 10:00 pm REQUISITOS: Mayores de 18 años (requisito indispensable). Secundaria completa. Con experiencia de 2 meses (formal o informal) Contar con herramientas de trabajo propias: PC o Laptop con MÍNIM",
+      "extra": {
+        "guid": "https://himalayas.app/companies/mdy/jobs/r-e-m-o-t-o-asesor-de-cross-selling-y-atc-full-time-comisiones-ilimitadas-lim",
+        "timezones": [
+          -5
+        ]
+      },
+      "signals": [
+        {
+          "id": "WK_NO_NAMED_HUMAN",
+          "severity": "weak",
+          "evidence": "No named person, company email or address"
+        },
+        {
+          "id": "PS_ESTABLISHED_BOARD",
+          "severity": "positive",
+          "support": 1,
+          "evidence": "himalayas"
+        },
+        {
+          "id": "PS_DISCLOSED_PAY",
+          "severity": "positive",
+          "support": 1,
+          "evidence": "salary"
+        }
+      ],
+      "tier": "screened",
+      "review": {
+        "status": "pending",
+        "by": null,
+        "at": null,
+        "note": null
+      },
+      "score": {
+        "total": 4,
+        "components": {
+          "currency": 0,
+          "protection": 1,
+          "international": 2,
+          "pay_quality": 0,
+          "freshness": 0,
+          "trending": 0,
+          "ease": 0,
+          "tier": 1
+        }
+      },
+      "sources_seen": [
+        "himalayas"
+      ],
+      "duplicate_of": null,
+      "status": "active",
+      "evidence": {
+        "domain": "himalayas.app",
+        "registered_at": "2020-04-27T11:32:29.351Z",
+        "age_days": 2431,
+        "registrar": "Namecheap Inc.",
+        "resolves": true,
+        "http_status": 403,
+        "final_url": "https://himalayas.app/companies/motive/jobs/smb-account-manager-spanish?utm_source=api",
+        "checked_at": "2026-12-23T19:17:29Z",
+        "self_hosted": false
+      }
+    },
+    {
+      "id": "c6d565697aeb95e4",
+      "source": "himalayas",
+      "category": "job",
+      "title": "Vice President, Strategic Advisory Services",
+      "company": "CorroHealth",
+      "audience": "skilled",
+      "competition": null,
+      "audience_locked": false,
+      "url": "https://himalayas.app/companies/corrohealth/jobs/vice-president-strategic-advisory-services?utm_source=api",
+      "apply_url": null,
+      "location_raw": "United States",
+      "social": false,
+      "nigeria_ok": false,
+      "remote": true,
+      "payment_rails": [
+        "unknown"
+      ],
+      "payment_protection": "platform",
+      "salary": {
+        "min": null,
+        "max": null,
+        "currency": null,
+        "period": "annual"
+      },
+      "posted_at": null,
+      "first_seen_at": "2026-12-29T10:30:36Z",
+      "deadline": null,
+      "snippet": "About Us: Our purpose is to help clients exceed their financial health goals. Across the reimbursement cycle, our scalable solutions and clinical expertise help solve programmatic needs. Enabling our teams with leading technology allows analytics to guide our solutions and keeps us accountable achieving goals. We build long-term careers by investing in YOU. We seek to create an environment that cultivates your professional development and personal growth, as we believe your s",
+      "extra": {
+        "guid": "https://himalayas.app/companies/corrohealth/jobs/vice-president-strategic-advisory-services",
+        "timezones": [
+          -10,
+          -9,
+          -8,
+          -7,
+          -6,
+          -5,
+          14
+        ]
+      },
+      "signals": [
+        {
+          "id": "PS_ESTABLISHED_BOARD",
+          "severity": "positive",
+          "support": 1,
+          "evidence": "himalayas"
+        },
+        {
+          "id": "PS_DISCLOSED_PAY",
+          "severity": "positive",
+          "support": 1,
+          "evidence": "salary"
+        }
+      ],
+      "tier": "screened",
+      "review": {
+        "status": "pending",
+        "by": null,
+        "at": null,
+        "note": null
+      },
+      "score": {
+        "total": 4,
+        "components": {
+          "currency": 0,
+          "protection": 1,
+          "international": 2,
+          "pay_quality": 0,
+          "freshness": 0,
+          "trending": 0,
+          "ease": 0,
+          "tier": 1
+        }
+      },
+      "sources_seen": [
+        "himalayas"
+      ],
+      "duplicate_of": null,
+      "status": "active",
+      "evidence": {
+        "domain": "himalayas.app",
+        "registered_at": "2020-04-27T11:32:29.351Z",
+        "age_days": 2431,
+        "registrar": "Namecheap Inc.",
+        "resolves": true,
+        "http_status": 403,
+        "final_url": "https://himalayas.app/companies/motive/jobs/smb-account-manager-spanish?utm_source=api",
+        "checked_at": "2026-12-23T19:17:29Z",
+        "self_hosted": false
+      }
+    },
+    {
+      "id": "6d2efd9cabc5c4be",
+      "source": "himalayas",
+      "category": "job",
+      "title": "Pessoa Engenheira de Soluções Braze | Inglês Fluente",
+      "company": "Pmweb",
+      "audience": "unknown",
+      "competition": null,
+      "audience_locked": false,
+      "url": "https://himalayas.app/companies/pmweb/jobs/pessoa-engenheira-de-solucoes-braze-ingles-fluente?utm_source=api",
+      "apply_url": null,
+      "location_raw": "Brazil",
+      "social": false,
+      "nigeria_ok": null,
+      "remote": true,
+      "payment_rails": [
+        "unknown"
+      ],
+      "payment_protection": "platform",
+      "salary": {
+        "min": null,
+        "max": null,
+        "currency": null,
+        "period": "annual"
+      },
+      "posted_at": null,
+      "first_seen_at": "2026-12-29T10:30:36Z",
+      "deadline": null,
+      "snippet": "Estamos em busca de uma pessoa que será a referência técnica em Braze para nossos clientes, conectando conhecimento tecnológico, visão consultiva e foco em resultados. Essa pessoa terá um papel estratégico na compreensão dos desafios de cada negócio, na identificação de oportunidades e no desenho de soluções personalizadas e viáveis. Também será responsável por acompanhar as implementações, garantindo a evolução das soluções e potencializando os resultados dos clientes. A atu",
+      "extra": {
+        "guid": "https://himalayas.app/companies/pmweb/jobs/pessoa-engenheira-de-solucoes-braze-ingles-fluente",
+        "timezones": [
+          -5,
+          -4,
+          -3,
+          -2
+        ]
+      },
+      "signals": [
+        {
+          "id": "WK_NO_NAMED_HUMAN",
+          "severity": "weak",
+          "evidence": "No named person, company email or address"
+        },
+        {
+          "id": "PS_ESTABLISHED_BOARD",
+          "severity": "positive",
+          "support": 1,
+          "evidence": "himalayas"
+        },
+        {
+          "id": "PS_DISCLOSED_PAY",
+          "severity": "positive",
+          "support": 1,
+          "evidence": "salary"
+        }
+      ],
+      "tier": "screened",
+      "review": {
+        "status": "pending",
+        "by": null,
+        "at": null,
+        "note": null
+      },
+      "score": {
+        "total": 4,
+        "components": {
+          "currency": 0,
+          "protection": 1,
+          "international": 2,
+          "pay_quality": 0,
+          "freshness": 0,
+          "trending": 0,
+          "ease": 0,
+          "tier": 1
+        }
+      },
+      "sources_seen": [
+        "himalayas"
+      ],
+      "duplicate_of": null,
+      "status": "active",
+      "evidence": {
+        "domain": "himalayas.app",
+        "registered_at": "2020-04-27T11:32:29.351Z",
+        "age_days": 2431,
+        "registrar": "Namecheap Inc.",
+        "resolves": true,
+        "http_status": 403,
+        "final_url": "https://himalayas.app/companies/motive/jobs/smb-account-manager-spanish?utm_source=api",
+        "checked_at": "2026-12-23T19:17:29Z",
+        "self_hosted": false
+      }
+    },
+    {
+      "id": "a90f4692900f526d",
+      "source": "himalayas",
+      "category": "job",
+      "title": "Engenheiro de Dados I - Estratégia de Dados | Grupo Autoglass",
+      "company": "Grupo Autoglass Engenharia",
+      "audience": "unknown",
+      "competition": null,
+      "audience_locked": false,
+      "url": "https://himalayas.app/companies/grupo-autoglass-engenharia/jobs/engenheiro-de-dados-i-estrategia-de-dados-grupo-autoglass?utm_source=api",
+      "apply_url": null,
+      "location_raw": "Brazil",
+      "social": false,
+      "nigeria_ok": null,
+      "remote": true,
+      "payment_rails": [
+        "unknown"
+      ],
+      "payment_protection": "platform",
+      "salary": {
+        "min": null,
+        "max": null,
+        "currency": null,
+        "period": "annual"
+      },
+      "posted_at": null,
+      "first_seen_at": "2026-12-29T10:30:36Z",
+      "deadline": null,
+      "snippet": "Olá! Já imaginou construir sua carreira em uma empresa com mais de 6.000 colaboradores, que acredita no potencial das pessoas e investe continuamente em desenvolvimento, inovação e excelência? Estamos em busca de um(a) Engenheiro de Dados I para fortalecer nossa equipe e contribuir com a transformação e integração de dados, garantindo consistência e suporte às análises da empresa. Se você se identifica com esse propósito e busca um ambiente desafiador, inovador e cheio de opo",
+      "extra": {
+        "guid": "https://himalayas.app/companies/grupo-autoglass-engenharia/jobs/engenheiro-de-dados-i-estrategia-de-dados-grupo-autoglass",
+        "timezones": [
+          -5,
+          -4,
+          -3,
+          -2
         ]
       },
       "signals": [
@@ -525724,7 +527222,7 @@
       "posted_at": null,
       "first_seen_at": "2026-10-20T11:08:39Z",
       "deadline": null,
-      "snippet": "Tags: Web3 Jobs • Blockchain Engineering Jobs • Cryptocurrency Backend Jobs • Blockchain Typescript Jobs • Cryptocurrency DeFi Jobs • Blockchain Web3 Jobs Aptos is a people-first blockchain on a mission to help billions of people achieve universal and fair access to decentralized assets in a safe and scalable way. Founded by some of the original creators and maintainers that researched, designed, and built the Diem blockchain to serve this purpose, we have dedicated several y",
+      "snippet": "Tags: Web3 Jobs • Cryptocurrency Engineering Jobs • Cryptocurrency Backend Jobs • Blockchain Typescript Jobs • Blockchain DeFi Jobs • Cryptocurrency Web3 Jobs Aptos is a people-first blockchain on a mission to help billions of people achieve universal and fair access to decentralized assets in a safe and scalable way. Founded by some of the original creators and maintainers that researched, designed, and built the Diem blockchain to serve this purpose, we have dedicated sever",
       "extra": {},
       "signals": [
         {
@@ -525799,7 +527297,7 @@
       "posted_at": null,
       "first_seen_at": "2026-10-20T11:08:39Z",
       "deadline": null,
-      "snippet": "Tags: Web3 Jobs • Cryptocurrency Compliance Jobs • Web3 Legal Jobs • Blockchain Operations Jobs • Web3 Aml Jobs • Cryptocurrency Customer Support Jobs • Web3 Web3 Jobs Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our industry-leading security, user fund transparency, trading engine speed, deep liquidity, and an unmatched po",
+      "snippet": "Tags: Web3 Jobs • Blockchain Compliance Jobs • Blockchain Legal Jobs • Web3 Operations Jobs • Cryptocurrency Aml Jobs • Cryptocurrency Customer Support Jobs • Cryptocurrency Web3 Jobs Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our industry-leading security, user fund transparency, trading engine speed, deep liquidity, and",
       "extra": {},
       "signals": [
         {
@@ -526545,7 +528043,7 @@
       "posted_at": null,
       "first_seen_at": "2026-10-20T11:08:39Z",
       "deadline": null,
-      "snippet": "Tags: Web3 Jobs • Cryptocurrency Web3 Jobs • Cryptocurrency Remote Jobs • Cryptocurrency Full Time Jobs • Cryptocurrency Bitcoin Jobs • Web3 Community Jobs Please submit your resume and join our talent pool, you will be notified of future job openings that might interest you! Blockstream was founded in 2014 by Dr. Adam Back and a group of fellow cryptographers and engineers passionate about Bitcoin and its potential to change the future of finance. Focusing on building fundam",
+      "snippet": "Tags: Web3 Jobs • Cryptocurrency Web3 Jobs • Blockchain Remote Jobs • Cryptocurrency Full Time Jobs • Cryptocurrency Bitcoin Jobs • Web3 Community Jobs Please submit your resume and join our talent pool, you will be notified of future job openings that might interest you! Blockstream was founded in 2014 by Dr. Adam Back and a group of fellow cryptographers and engineers passionate about Bitcoin and its potential to change the future of finance. Focusing on building fundamenta",
       "extra": {},
       "signals": [
         {
@@ -531221,7 +532719,7 @@
       "posted_at": null,
       "first_seen_at": "2026-11-13T00:33:10Z",
       "deadline": null,
-      "snippet": "Tags: Web3 Jobs • Blockchain Rust Jobs • Web3 Developer Jobs • Blockchain Open Source Jobs • Web3 Bitcoin Jobs • Web3 Infrastructure Jobs Blockstream was founded in 2014 by Dr. Adam Back and a group of fellow cryptographers and engineers who are passionate about Bitcoin and its potential to change the world. Today, Blockstream is the leading Bitcoin company, providing cutting-edge infrastructure solutions for enterprises, institutions, and individual Bitcoin users. We develop",
+      "snippet": "Tags: Web3 Jobs • Blockchain Rust Jobs • Cryptocurrency Developer Jobs • Web3 Open Source Jobs • Web3 Bitcoin Jobs • Blockchain Infrastructure Jobs Blockstream was founded in 2014 by Dr. Adam Back and a group of fellow cryptographers and engineers who are passionate about Bitcoin and its potential to change the world. Today, Blockstream is the leading Bitcoin company, providing cutting-edge infrastructure solutions for enterprises, institutions, and individual Bitcoin users. ",
       "extra": {},
       "signals": [
         {
@@ -537763,7 +539261,7 @@
       "posted_at": null,
       "first_seen_at": "2026-12-19T16:37:23Z",
       "deadline": null,
-      "snippet": "Tags: Web3 Jobs • Web3 Smart Contract Jobs • Blockchain Engineering Jobs • Blockchain Solidity Jobs • Cryptocurrency Full Time Jobs • Web3 Web3 Jobs JD – Global Markets & Banking - Digital Assets Engineering – Vice President Senior Software Engineer - Tokenization – Multi Chains Role Overview Join Goldman Sachs’ Digital Assets Engineering team and help build institutional-grade tokenization capabilities across Global Markets and Banking. The team is developing scalable, secur",
+      "snippet": "Tags: Web3 Jobs • Blockchain Smart Contract Jobs • Blockchain Engineering Jobs • Blockchain Solidity Jobs • Blockchain Full Time Jobs • Blockchain Web3 Jobs JD – Global Markets & Banking - Digital Assets Engineering – Vice President Senior Software Engineer - Tokenization – Multi Chains Role Overview Join Goldman Sachs’ Digital Assets Engineering team and help build institutional-grade tokenization capabilities across Global Markets and Banking. The team is developing scalabl",
       "extra": {},
       "signals": [
         {
@@ -537838,7 +539336,7 @@
       "posted_at": null,
       "first_seen_at": "2026-12-21T16:47:05Z",
       "deadline": null,
-      "snippet": "Tags: Web3 Jobs • Cryptocurrency Business Development Jobs • Cryptocurrency Senior Jobs • Web3 Remote Jobs • Blockchain Full Time Jobs Nethermind Security is looking for a highly experienced Business Development professional to drive growth within the institutional market. The ideal candidate has a proven track record of selling security audits and adjacent cybersecurity products & services to institutional clients, preferably gained at an established blockchain security firm",
+      "snippet": "Tags: Web3 Jobs • Cryptocurrency Business Development Jobs • Cryptocurrency Senior Jobs • Blockchain Remote Jobs • Cryptocurrency Full Time Jobs Nethermind Security is looking for a highly experienced Business Development professional to drive growth within the institutional market. The ideal candidate has a proven track record of selling security audits and adjacent cybersecurity products & services to institutional clients, preferably gained at an established blockchain sec",
       "extra": {},
       "signals": [
         {
@@ -537913,7 +539411,7 @@
       "posted_at": null,
       "first_seen_at": "2026-12-23T05:01:15Z",
       "deadline": null,
-      "snippet": "Tags: Web3 Jobs • Blockchain Designer Jobs • Web3 Copywriter Jobs • Web3 Full Time Jobs • Web3 Web3 Jobs #### About the role We are looking for a true one-person creative studio. You will take an idea from first spark to finished film: you crack the concept, write the words, art direct the look, and produce the final video yourself with generative AI tools. You will work at the pace of a global fintech brand, delivering work that is sharp, on brand, and ready to go live acros",
+      "snippet": "Tags: Web3 Jobs • Web3 Designer Jobs • Web3 Copywriter Jobs • Blockchain Full Time Jobs • Blockchain Web3 Jobs #### About the role We are looking for a true one-person creative studio. You will take an idea from first spark to finished film: you crack the concept, write the words, art direct the look, and produce the final video yourself with generative AI tools. You will work at the pace of a global fintech brand, delivering work that is sharp, on brand, and ready to go live",
       "extra": {},
       "signals": [
         {
@@ -537993,7 +539491,7 @@
       "posted_at": null,
       "first_seen_at": "2026-12-23T12:27:46Z",
       "deadline": null,
-      "snippet": "Tags: Web3 Jobs • Blockchain Human Resources Jobs • Web3 Operations Jobs • Blockchain Internship Jobs • Cryptocurrency Web3 Jobs About the RoleWe are looking for a detail-oriented, proactive and tech-savvy HR Intern to support our HR Operations and Payroll team. The ideal candidate is comfortable working with data and enjoys leveraging AI tools to improve efficiency, simplify repetitive tasks and enhance the accuracy of daily HR operations.Key Responsibilities1. MPF & Benefit",
+      "snippet": "Tags: Web3 Jobs • Blockchain Human Resources Jobs • Blockchain Operations Jobs • Cryptocurrency Internship Jobs • Web3 Web3 Jobs About the RoleWe are looking for a detail-oriented, proactive and tech-savvy HR Intern to support our HR Operations and Payroll team. The ideal candidate is comfortable working with data and enjoys leveraging AI tools to improve efficiency, simplify repetitive tasks and enhance the accuracy of daily HR operations.Key Responsibilities1. MPF & Benefit",
       "extra": {},
       "signals": [
         {
@@ -538068,7 +539566,7 @@
       "posted_at": null,
       "first_seen_at": "2026-12-24T19:14:29Z",
       "deadline": null,
-      "snippet": "Tags: Web3 Jobs • Cryptocurrency Ai Jobs • Web3 Business Development Jobs • Web3 Senior Jobs • Blockchain Full Time Jobs • Web3 Web3 Jobs OverviewAIの進化により、企業におけるAI活用は、個人の生産性向上からAI Agentと人が協働しながら業務を遂行する新しい働き方へと大きく変化しています。これから求められるのは、既存業務をAIによって効率化するだけではなく、AIを前提に業務プロセスそのものを見直し、再設計し、新たなビジネス価値を創出することです。MicrosoftのAI Business Solutions（ABS）は、Microsoft 365およびCopilotを中心としたWorkforce Transformationと、Dynamics 365、Power Platform、Copilot Studioなどを活用したBusiness Process Transformationを一体として捉",
+      "snippet": "Tags: Web3 Jobs • Cryptocurrency Ai Jobs • Blockchain Business Development Jobs • Blockchain Senior Jobs • Web3 Full Time Jobs • Blockchain Web3 Jobs OverviewAIの進化により、企業におけるAI活用は、個人の生産性向上からAI Agentと人が協働しながら業務を遂行する新しい働き方へと大きく変化しています。これから求められるのは、既存業務をAIによって効率化するだけではなく、AIを前提に業務プロセスそのものを見直し、再設計し、新たなビジネス価値を創出することです。MicrosoftのAI Business Solutions（ABS）は、Microsoft 365およびCopilotを中心としたWorkforce Transformationと、Dynamics 365、Power Platform、Copilot Studioなどを活用したBusiness Process Transform",
       "extra": {},
       "signals": [
         {
@@ -538143,7 +539641,7 @@
       "posted_at": null,
       "first_seen_at": "2026-12-26T09:04:22Z",
       "deadline": null,
-      "snippet": "Tags: Web3 Jobs • Blockchain Data Analyst Jobs • Web3 Data Jobs • Web3 Full Time Jobs Data Analysts drive key business decisions, collaborating with stakeholders to deliver actionable insights that fuel Revolut’s success. Using tools like SQL, Python, Looker, GCP, and Jira, they transform data into strategic recommendations that shape our products and services. Apply here 👉 Data Analyst (Engineer)",
+      "snippet": "Tags: Web3 Jobs • Blockchain Data Analyst Jobs • Blockchain Data Jobs • Web3 Full Time Jobs Data Analysts drive key business decisions, collaborating with stakeholders to deliver actionable insights that fuel Revolut’s success. Using tools like SQL, Python, Looker, GCP, and Jira, they transform data into strategic recommendations that shape our products and services. Apply here 👉 Data Analyst (Engineer)",
       "extra": {},
       "signals": [
         {
@@ -538218,7 +539716,7 @@
       "posted_at": null,
       "first_seen_at": "2026-12-26T09:04:22Z",
       "deadline": null,
-      "snippet": "Tags: Web3 Jobs • Cryptocurrency Finance Jobs • Cryptocurrency Manager Jobs • Blockchain Full Time Jobs • Blockchain Web3 Jobs Trade FinanceFind endless opportunities to solve our clients' toughest challenges, as you work with exceptional people, the latest tech, and leading companies across industries.Practice: Banking, Industry Consulting, Strategy & Consulting Global Network (earlier named as Capability Network) I Areas of Work: Trade Finance, Corporate Banking | Level: Ma",
+      "snippet": "Tags: Web3 Jobs • Web3 Finance Jobs • Cryptocurrency Manager Jobs • Cryptocurrency Full Time Jobs • Cryptocurrency Web3 Jobs Trade FinanceFind endless opportunities to solve our clients' toughest challenges, as you work with exceptional people, the latest tech, and leading companies across industries.Practice: Banking, Industry Consulting, Strategy & Consulting Global Network (earlier named as Capability Network) I Areas of Work: Trade Finance, Corporate Banking | Level: Mana",
       "extra": {},
       "signals": [
         {
@@ -538293,7 +539791,7 @@
       "posted_at": null,
       "first_seen_at": "2026-12-27T16:49:17Z",
       "deadline": null,
-      "snippet": "Tags: Web3 Jobs • Cryptocurrency Sales Jobs • Blockchain Ai Jobs • Blockchain Full Time Jobs • Cryptocurrency Web3 Jobs OverviewMCAPS-Core accelerates customer outcomes and business growth. By uniting product, engineering, marketing, sales, customer success, and partners around a common customer mission, we help customers realize value faster and turn innovation into measurable business impact. Through deep technical expertise and differentiated go-to-market execution, we win",
+      "snippet": "Tags: Web3 Jobs • Cryptocurrency Sales Jobs • Web3 Ai Jobs • Web3 Full Time Jobs • Cryptocurrency Web3 Jobs OverviewMCAPS-Core accelerates customer outcomes and business growth. By uniting product, engineering, marketing, sales, customer success, and partners around a common customer mission, we help customers realize value faster and turn innovation into measurable business impact. Through deep technical expertise and differentiated go-to-market execution, we win competitive",
       "extra": {},
       "signals": [
         {
@@ -538363,7 +539861,7 @@
       "posted_at": null,
       "first_seen_at": "2026-12-27T21:15:51Z",
       "deadline": null,
-      "snippet": "Tags: Web3 Jobs • Web3 Executive Jobs • Blockchain Project Manager Jobs • Blockchain Full Time Jobs • Web3 Web3 Jobs Overview Industry Solutions Delivery (ISD) is a global organization of more than 6,000 strategic sellers, industry experts, engineers, architects, consultants, and delivery professionals. We work side by side with the world’s most influential companies to deliver Microsoft technology and accelerate their digital transformation journeys. Our team values diverse ",
+      "snippet": "Tags: Web3 Jobs • Blockchain Executive Jobs • Cryptocurrency Project Manager Jobs • Web3 Full Time Jobs • Cryptocurrency Web3 Jobs Overview Industry Solutions Delivery (ISD) is a global organization of more than 6,000 strategic sellers, industry experts, engineers, architects, consultants, and delivery professionals. We work side by side with the world’s most influential companies to deliver Microsoft technology and accelerate their digital transformation journeys. Our team v",
       "extra": {},
       "signals": [
         {
@@ -538433,7 +539931,7 @@
       "posted_at": null,
       "first_seen_at": "2026-12-28T01:21:32Z",
       "deadline": null,
-      "snippet": "Tags: Web3 Jobs • Cryptocurrency Executive Jobs • Blockchain Operations Jobs • Web3 Remote Jobs • Blockchain Full Time Jobs • Blockchain Web3 Jobs Interested in working on cutting-edge blockchain technology and creating equitable access to the global financial system? Since 2014, the mission-driven team at the Stellar Development Foundation (SDF) has helped fuel the tremendous growth of the Stellar blockchain network, an open-source platform that operates at high-scale today.",
+      "snippet": "Tags: Web3 Jobs • Web3 Executive Jobs • Web3 Operations Jobs • Cryptocurrency Remote Jobs • Web3 Full Time Jobs • Blockchain Web3 Jobs Interested in working on cutting-edge blockchain technology and creating equitable access to the global financial system? Since 2014, the mission-driven team at the Stellar Development Foundation (SDF) has helped fuel the tremendous growth of the Stellar blockchain network, an open-source platform that operates at high-scale today. Developers ",
       "extra": {},
       "signals": [
         {
@@ -538508,7 +540006,7 @@
       "posted_at": null,
       "first_seen_at": "2026-12-28T01:21:32Z",
       "deadline": null,
-      "snippet": "Tags: Web3 Jobs • Blockchain Compliance Jobs • Web3 Director Jobs • Web3 Aml Jobs • Cryptocurrency Web3 Jobs About the Company Born from groundbreaking research at Columbia University and Yale University, CertiK is a leading Web3 security company focused on securing blockchain protocols, smart contracts, and decentralized applications through cutting-edge security research, formal verification, and AI-powered technology. Founded in 2017 and headquartered in New York City, Cer",
+      "snippet": "Tags: Web3 Jobs • Blockchain Compliance Jobs • Blockchain Director Jobs • Cryptocurrency Aml Jobs • Web3 Web3 Jobs About the Company Born from groundbreaking research at Columbia University and Yale University, CertiK is a leading Web3 security company focused on securing blockchain protocols, smart contracts, and decentralized applications through cutting-edge security research, formal verification, and AI-powered technology. Founded in 2017 and headquartered in New York Cit",
       "extra": {},
       "signals": [
         {
@@ -538583,7 +540081,7 @@
       "posted_at": null,
       "first_seen_at": "2026-12-28T19:49:21Z",
       "deadline": null,
-      "snippet": "Tags: Web3 Jobs • Blockchain Project Manager Jobs • Blockchain Risk Jobs • Cryptocurrency Cryptography Jobs • Web3 Full Time Jobs • Cryptocurrency Web3 Jobs Our Deloitte Regulatory, Risk & Forensic team helps client leaders translate multifaceted risk and an evolving regulatory environment into defensible actions that strengthen, protect, and transform their organization. Join our team and use advanced data, AI, and emerging technologies with industry insights to help clients",
+      "snippet": "Tags: Web3 Jobs • Web3 Project Manager Jobs • Web3 Risk Jobs • Blockchain Cryptography Jobs • Cryptocurrency Full Time Jobs • Cryptocurrency Web3 Jobs Our Deloitte Regulatory, Risk & Forensic team helps client leaders translate multifaceted risk and an evolving regulatory environment into defensible actions that strengthen, protect, and transform their organization. Join our team and use advanced data, AI, and emerging technologies with industry insights to help clients bring",
       "extra": {},
       "signals": [
         {
